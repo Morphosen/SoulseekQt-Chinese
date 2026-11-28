@@ -1,0 +1,4394 @@
+[
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "%1 Days Left",
+    "comment": "",
+    "translations": [
+      "%1 Días Restantes"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Available",
+    "comment": "",
+    "translations": [
+      "Disponible"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Away",
+    "comment": "",
+    "translations": [
+      "Ausente"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Support Soulseek!",
+    "comment": "",
+    "translations": [
+      "Apoya a Soulseek!"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Thank you for supporting Soulseek!",
+    "comment": "",
+    "translations": [
+      "Gracias por apoyar a Soulseek!"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Add Shared Folder",
+    "comment": "",
+    "translations": [
+      "Agregar Carpeta Compartida"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder accessible to all user list users",
+    "comment": "",
+    "translations": [
+      "Carpeta accesible a todos los usuarios de la lista de usuarios"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder accessible to everyone",
+    "comment": "",
+    "translations": [
+      "Carpeta accesible a todos"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder accessible to specific user list groups:",
+    "comment": "",
+    "translations": [
+      "Carpeta accesible a grupos específicos de la lista de usuarios:"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder is visible to everyone",
+    "comment": "",
+    "translations": [
+      "Carpeta es visible para todos"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Select &Folder",
+    "comment": "",
+    "translations": [
+      "Seleccionar &Carpeta"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Select Folder to Share",
+    "comment": "",
+    "translations": [
+      "Seleccionar Carpeta para Compartir"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "Add User",
+    "comment": "",
+    "translations": [
+      "Agregar Usuario"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User added to list.",
+    "comment": "",
+    "translations": [
+      "Usuario agregado a la lista."
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User already in list.",
+    "comment": "",
+    "translations": [
+      "Usuario ya esta en la lista."
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User name does not exist.",
+    "comment": "",
+    "translations": [
+      "Nombre de usuario no existe."
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User name must not be empty.",
+    "comment": "",
+    "translations": [
+      "Nombre de usuario no debe estar vacío."
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User name:",
+    "comment": "",
+    "translations": [
+      "Nombre de usuario:"
+    ]
+  },
+  {
+    "context": "AdminMessageDialog",
+    "sourceText": "Sent",
+    "comment": "",
+    "translations": [
+      "Enviado"
+    ]
+  },
+  {
+    "context": "AdminMessageDialog",
+    "sourceText": "SoulseekQt Admin Message",
+    "comment": "",
+    "translations": [
+      "Mensaje del Administrador de SoulseekQt"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "Cancelar"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Change",
+    "comment": "",
+    "translations": [
+      "Cambiar"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Change Listening Port",
+    "comment": "",
+    "translations": [
+      "Cambiar Puerto de Escucha"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Change to Listening Port Pending",
+    "comment": "",
+    "translations": [
+      "Cambiar al Puerto de Escucha Pendiente"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Changes to the listening port will take effect after a client restart.",
+    "comment": "",
+    "translations": [
+      "Cambios en el puerto de escucha tendrán efecto después de un reinicio del cliente."
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Invalid Port Number",
+    "comment": "",
+    "translations": [
+      "Numero de Puerto Inválido"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "New port:",
+    "comment": "",
+    "translations": [
+      "Nuevo puerto:"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Port Number Not Changed",
+    "comment": "",
+    "translations": [
+      "Numero de Puerto No Cambiado"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Port number has not been changed.",
+    "comment": "",
+    "translations": [
+      "Numero de puerto no ha sido cambiado."
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Port number must be in the range of 1 to 65535.",
+    "comment": "",
+    "translations": [
+      "Numero de puerto debe estar en el rango de 1 a 65535."
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "Cancelar"
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "Change Password",
+    "comment": "",
+    "translations": [
+      "Cambiar Contraseña"
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "New Password:",
+    "comment": "",
+    "translations": [
+      "Nueva Contraseña:"
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "Ok",
+    "comment": "",
+    "translations": [
+      "Aceptar"
+    ]
+  },
+  {
+    "context": "ChatForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "ChatLogForm",
+    "sourceText": "Are you sure you want to erase the contents of this log?",
+    "comment": "",
+    "translations": [
+      "Estás seguro que deseas borrar los contenidos de este registro?"
+    ]
+  },
+  {
+    "context": "ChatLogForm",
+    "sourceText": "Clear log?",
+    "comment": "",
+    "translations": [
+      "Limpiar registro?"
+    ]
+  },
+  {
+    "context": "ChatLogForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "ChatsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "ChatsForm",
+    "sourceText": "Message List",
+    "comment": "",
+    "translations": [
+      "Lista de Mensajes"
+    ]
+  },
+  {
+    "context": "ColorSelectionDialog",
+    "sourceText": "Change",
+    "comment": "",
+    "translations": [
+      "Cambiar"
+    ]
+  },
+  {
+    "context": "ColorSelectionDialog",
+    "sourceText": "Select Colors",
+    "comment": "",
+    "translations": [
+      "Seleccionar Colores"
+    ]
+  },
+  {
+    "context": "CompleteDownloadsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "CreateRoomDialog",
+    "sourceText": "Create Room",
+    "comment": "",
+    "translations": [
+      "Crear Sala"
+    ]
+  },
+  {
+    "context": "CreateRoomDialog",
+    "sourceText": "Create private room",
+    "comment": "",
+    "translations": [
+      "Crear sala privada"
+    ]
+  },
+  {
+    "context": "CreateRoomDialog",
+    "sourceText": "Create/Enter Room",
+    "comment": "",
+    "translations": [
+      "Crear/Entrar a la Sala"
+    ]
+  },
+  {
+    "context": "DataDialog",
+    "sourceText": "Data",
+    "comment": "",
+    "translations": [
+      "Datos"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Client data successfully dumped to file.",
+    "comment": "",
+    "translations": [
+      "Datos del cliente volcados correctamente al archivo."
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Data Dump Failed",
+    "comment": "",
+    "translations": [
+      "Volcado de Datos Fallido"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Data Dump Succeeded",
+    "comment": "",
+    "translations": [
+      "Volcado de Datos Correcto"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Dump Data",
+    "comment": "",
+    "translations": [
+      "Volcar Datos"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Error dumping client data to file.",
+    "comment": "",
+    "translations": [
+      "Error volcando los datos del cliente al archivo."
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Logs",
+    "comment": "",
+    "translations": [
+      "Registros"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Show Data",
+    "comment": "",
+    "translations": [
+      "Mostrar Datos"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Tracked Users",
+    "comment": "",
+    "translations": [
+      "Usuarios Rastreados"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Type Navigator",
+    "comment": "",
+    "translations": [
+      "Tipo de Navegador"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "Usuario"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "All files shown.",
+    "comment": "",
+    "translations": [
+      "Todos los archivos mostrados."
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "Cancelar"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Download Files in Folder",
+    "comment": "",
+    "translations": [
+      "Descargar Archivos de la Carpeta"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Download Selected",
+    "comment": "",
+    "translations": [
+      "Descargar Seleccionado"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Filename",
+    "comment": "",
+    "translations": [
+      "Nombre del archivo"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Queue paused",
+    "comment": "",
+    "translations": [
+      "En Cola Pausada"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Requesting list of files in folder...",
+    "comment": "",
+    "translations": [
+      "Solicitando lista de archivos en la carpeta..."
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Save to subfolder:",
+    "comment": "",
+    "translations": [
+      "Guardar en subcarpeta:"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Select All",
+    "comment": "",
+    "translations": [
+      "Seleccionar Todo"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Select None",
+    "comment": "",
+    "translations": [
+      "Seleccionar Ninguno"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Select Visible in Search Results",
+    "comment": "",
+    "translations": [
+      "Seleccionar Visible en los Resultados de Búsqueda"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "All downloads from user complete",
+    "comment": "",
+    "translations": [
+      "Todas las descargas del usuario se hayan completado"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "File download completes",
+    "comment": "",
+    "translations": [
+      "La Descarga del archivo se haya completado"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Folder download completes",
+    "comment": "",
+    "translations": [
+      "La Descarga de la carpeta se haya completado"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Notify me when...",
+    "comment": "",
+    "translations": [
+      "Notificarme cuando..."
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Open File",
+    "comment": "",
+    "translations": [
+      "Abrir Archivo"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Open Folder",
+    "comment": "",
+    "translations": [
+      "Abrir Carpeta"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Pause download",
+    "comment": "",
+    "translations": [
+      "Pausar descarga"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Pause downloads",
+    "comment": "",
+    "translations": [
+      "Pausar descargas"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Re-run Search: ",
+    "comment": "",
+    "translations": [
+      "Re-ejecutar Buscar: "
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Remove download",
+    "comment": "",
+    "translations": [
+      "Remover descarga"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Remove downloads",
+    "comment": "",
+    "translations": [
+      "Remover descargas"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Resume download",
+    "comment": "",
+    "translations": [
+      "Reanudar descarga"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Resume downloads",
+    "comment": "",
+    "translations": [
+      "Reanudar descargas"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Retry download",
+    "comment": "",
+    "translations": [
+      "Reintentar descarga"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Retry downloads",
+    "comment": "",
+    "translations": [
+      "Reintentar descargas"
+    ]
+  },
+  {
+    "context": "ExcludedExtensionsDialog",
+    "sourceText": "Excluded Download Extensions",
+    "comment": "",
+    "translations": [
+      "Extensiones Excluidas para Descargar"
+    ]
+  },
+  {
+    "context": "ExcludedExtensionsDialog",
+    "sourceText": "New Excluded Extension",
+    "comment": "",
+    "translations": [
+      "Nueva Extensión Excluida"
+    ]
+  },
+  {
+    "context": "ExcludedExtensionsDialog",
+    "sourceText": "Remove",
+    "comment": "",
+    "translations": [
+      "Remover"
+    ]
+  },
+  {
+    "context": "FilterHelpDialog",
+    "sourceText": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'MS Shell Dlg 2'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Enter words into the filter box to only show combinations of folders and files that contain those words. For example entering:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">into the filter box will only show files that either contain both those words (considering the folder they are in as well.)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Prefix a word with a dash to make sure files shown </span><span style=\" font-size:12pt; font-weight:600;\">don't</span><span style=\" font-size:12pt;\"> contain the word:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container -bothersome</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Will show the same files as the first example, except for files that have &quot;bothersome&quot; in their name or in their folder name.</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">In addition, these special tokens will filter files based on certain attributes:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minbitrate</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> (show audio files with a minimum bitrate of </span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\">.)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesize</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> (show files with a minimum filesize of </span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> MB)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesinfolder</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> (show folders with at least </span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> files in them)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">isvbr</span><span style=\" font-size:12pt;\"> (show variable bitrate audio files)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">iscbr</span><span style=\" font-size:12pt;\"> (show constant bitrate audio files)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">(Acceptable shorthands: </span><span style=\" font-size:12pt; font-weight:600;\">mbr</span><span style=\" font-size:12pt;\"> instead of </span><span style=\" font-size:12pt; font-weight:600;\">minbitrate</span><span style=\" font-size:12pt;\">, </span><span style=\" font-size:12pt; font-weight:600;\">mfs</span><span style=\" font-size:12pt; font-weight:600; font-style:italic;\"> </span><span style=\" font-size:12pt;\">instead of </span><span style=\" font-size:12pt; font-weight:600;\">minfilesize</span><span style=\" font-size:12pt; font-style:italic;\">, </span><span style=\" font-size:12pt; font-weight:600;\">mfif</span><span style=\" font-size:12pt;\"> instead of </span><span style=\" font-size:12pt; font-weight:600;\">minfilesinfolder</span><span style=\" font-size:12pt;\">)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">For example typing this into the filter box:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container iscbr minbitrate:320 minfilesize:10 minfilesinfolder:8</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Will show all files with 'lackluster' and 'container' in their name or folder name, that are constant bitrate encoded, of a minimum bitrate of 320, a minimum file size of 10 megabytes and that are in folders with at least 8 visible (non-filtered) files in them.</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Using shorthands, this example is identical to the one above:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container iscbr mbr:320 mfs:10 mfif:8</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p></body></html>",
+    "comment": "",
+    "translations": [
+      "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'MS Shell Dlg 2'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Introduzca palabras en la caja de filtro para mostrar solamente las combinaciones de las carpetas y archivos que contengan esas palabras. Por ejemplo entrando:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">contenedor mediocre</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">en la caja del filtro sólo se mostrarán los archivos que contengan cualquier de esas dos palabras (considerando la carpeta en donde estos estén también.)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Prefije una palabra con un guión para asegurarse de que los archivos que se mostraran </span><span style=\" font-size:12pt; font-weight:600;\">no</span><span style=\" font-size:12pt;\"> contienen la palabra:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">contenedor mediocre -molesto</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Mostrará los mismos archivos que el primer ejemplo, a excepción de los archivos que tienen &quot;molesto&quot; en su nombre o en su nombre de carpeta.</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Adicionalmente, estas fichas especiales filtrarán los archivos basándose en ciertos atributos:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minbitrate</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">numero</span><span style=\" font-size:12pt;\"> (muestra archivos de audio con un mínimo bitrate de </span><span style=\" font-size:12pt; font-style:italic;\">numero</span><span style=\" font-size:12pt;\">.)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesize</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">numero</span><span style=\" font-size:12pt;\"> (muestra archivos con un tamaño de archivo mínimo de </span><span style=\" font-size:12pt; font-style:italic;\">numero</span><span style=\" font-size:12pt;\"> MB)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesinfolder</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">numero</span><span style=\" font-size:12pt;\"> (muestra carpetas con al menos </span><span style=\" font-size:12pt; font-style:italic;\">numero</span><span style=\" font-size:12pt;\"> archivos en ellas)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">isvbr</span><span style=\" font-size:12pt;\"> (muestra los archivos de audio de bitrate variable)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">iscbr</span><span style=\" font-size:12pt;\"> (muestra los archivos de audio de bitrate constante)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">(Abreviaturas aceptables: </span><span style=\" font-size:12pt; font-weight:600;\">mbr</span><span style=\" font-size:12pt;\"> en vez de </span><span style=\" font-size:12pt; font-weight:600;\">minbitrate</span><span style=\" font-size:12pt;\">, </span><span style=\" font-size:12pt; font-weight:600;\">mfs</span><span style=\" font-size:12pt; font-weight:600; font-style:italic;\"> </span><span style=\" font-size:12pt;\">en vez de </span><span style=\" font-size:12pt; font-weight:600;\">minfilesize</span><span style=\" font-size:12pt; font-style:italic;\">, </span><span style=\" font-size:12pt; font-weight:600;\">mfif</span><span style=\" font-size:12pt;\"> en vez de </span><span style=\" font-size:12pt; font-weight:600;\">minfilesinfolder</span><span style=\" font-size:12pt;\">)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Por ejemplo escribiendo esto en la caja de filtro:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">contenedor mediocre iscbr minbitrate:320 minfilesize:10 minfilesinfolder:8</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Mostrará todos los archivos con 'mediocre' y 'contenedor' en su nombre o nombre de carpeta, que tienen un codificado de bitrate constante, de un mínimo bitrate de 320, un tamaño de archivo mínimo de 10 megabytes y que están en carpetas con al menos 8 archivos visibles en ellas (no-filtrados).</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Usando abreviaturas, este ejemplo es idéntico al de arriba:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">contenedor mediocre iscbr mbr:320 mfs:10 mfif:8</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p></body></html>"
+    ]
+  },
+  {
+    "context": "FilterHelpDialog",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "Ayuda del Filtro"
+    ]
+  },
+  {
+    "context": "FilterHelpDialog",
+    "sourceText": "Ok",
+    "comment": "",
+    "translations": [
+      "Aceptar"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Add",
+    "comment": "",
+    "translations": [
+      "Agregar"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Chat Filter Words",
+    "comment": "",
+    "translations": [
+      "Palabras Filtradas de la Charla"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Filter Words",
+    "comment": "",
+    "translations": [
+      "Palabras Filtradas"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Filtered Messages",
+    "comment": "",
+    "translations": [
+      "Mensajes Filtrados"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Remove",
+    "comment": "",
+    "translations": [
+      "Remover"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Gift",
+    "comment": "",
+    "translations": [
+      "Regalar"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Gift Privileges",
+    "comment": "",
+    "translations": [
+      "Regalar Privilegios"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Gift Privileges to",
+    "comment": "",
+    "translations": [
+      "Regalar Privilegios a"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Number of days to gift",
+    "comment": "",
+    "translations": [
+      "Numero de días a regalar"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.SF NS Text'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Login failed due to a wrong username/password combination. If you haven't logged in in a while, it's possible your username was recycled and taken by another user. Please try logging in with a different username and password using the button below, or via the 'Login As' button above the Options-&gt;Login tab.</p></body></html>",
+    "comment": "",
+    "translations": [
+      "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.SF NS Text'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Inicio de Sesión fallido debido a una incorrecta combinación de nombre de usuario/contraseña. Si no has iniciado sesión desde hace tiempo, es posible que tu nombre de usuario haya sido reciclado y tomado por otro usuario. Por favor intenta iniciar sesión con un nombre de usuario y contraseña diferente utilizando el botón inferior, o mediante el botón superior 'Iniciar Sesión Como' de la pestaña Opciones-&gt;Iniciar Sesión.</p></body></html>"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "Invalid Username and Password",
+    "comment": "",
+    "translations": [
+      "Nombre de Usuario y Contraseña Inválido"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "Log In with Different Username/Password",
+    "comment": "",
+    "translations": [
+      "Iniciar Sesión con Nombre de Usuario/Contraseña Diferente"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "Ok",
+    "comment": "",
+    "translations": [
+      "Aceptar"
+    ]
+  },
+  {
+    "context": "ItemLogDialog",
+    "sourceText": "Item Log",
+    "comment": "",
+    "translations": [
+      "Registro de Artículos"
+    ]
+  },
+  {
+    "context": "LogForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "Cancelar"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Login",
+    "comment": "",
+    "translations": [
+      "Iniciar Sesión"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Login As...",
+    "comment": "",
+    "translations": [
+      "Iniciar Sesión Como..."
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Password",
+    "comment": "",
+    "translations": [
+      "Contraseña"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Username",
+    "comment": "",
+    "translations": [
+      "Nombre de Usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "%1 files added.",
+    "comment": "",
+    "translations": [
+      "%1 archivos agregados."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "%1 files removed.",
+    "comment": "",
+    "translations": [
+      "%1 archivos removidos."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "&Connect",
+    "comment": "",
+    "translations": [
+      "&Conectar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "&Data",
+    "comment": "",
+    "translations": [
+      "&Datos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "&Disconnect",
+    "comment": "",
+    "translations": [
+      "&Desconectar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Accept uploads from all user list users",
+    "comment": "",
+    "translations": [
+      "Aceptar subidas de todos los usuarios de la lista de usuarios"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Accessible to",
+    "comment": "",
+    "translations": [
+      "Accesible a"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Activity based",
+    "comment": "",
+    "translations": [
+      "Basado en la actividad"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Add User",
+    "comment": "",
+    "translations": [
+      "Agregar Usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Are you sure you want to reset your client's color settings?",
+    "comment": "",
+    "translations": [
+      "Estás seguro que quieres reiniciar tus configuraciones de colores del cliente?"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Auto-expand newly browsed shares",
+    "comment": "",
+    "translations": [
+      "Auto-Expandir compartidos explorados recientemente"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Automatically disable listening ports after",
+    "comment": "",
+    "translations": [
+      "Desactivar automáticamente puertos de escucha después de"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Automatically toggle away mode when idle",
+    "comment": "",
+    "translations": [
+      "Cambiar automáticamente a modo ausente cuando está inactivo"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Browse",
+    "comment": "",
+    "translations": [
+      "Explorar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Browse User's Files",
+    "comment": "",
+    "translations": [
+      "Explorar Archivos del Usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Browsed Share:",
+    "comment": "",
+    "translations": [
+      "Compartidos Explorados:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Button Background",
+    "comment": "",
+    "translations": [
+      "Fondo del Botón"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Button Text",
+    "comment": "",
+    "translations": [
+      "Texto del Botón"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Cannot change username while online",
+    "comment": "",
+    "translations": [
+      "No puedes cambiar el nombre de usuario mientras estas en linea"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Change Listening Port",
+    "comment": "",
+    "translations": [
+      "Cambiar Puerto de Escucha"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Change Password",
+    "comment": "",
+    "translations": [
+      "Cambiar Contraseña"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat",
+    "comment": "",
+    "translations": [
+      "Charla"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Own Messages",
+    "comment": "",
+    "translations": [
+      "Charla - Mensajes Propios"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Statuses",
+    "comment": "",
+    "translations": [
+      "Charla - Estados"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Timestamps",
+    "comment": "",
+    "translations": [
+      "Charla - Marcas de Tiempo"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Usernames",
+    "comment": "",
+    "translations": [
+      "Charla - Nombres de Usuarios"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat Filter Words",
+    "comment": "",
+    "translations": [
+      "Palabras Filtradas de la Charla"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat Log",
+    "comment": "",
+    "translations": [
+      "Registro de la Charla"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat timestamps:",
+    "comment": "",
+    "translations": [
+      "Marcas de tiempo de la charla:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Check Ports",
+    "comment": "",
+    "translations": [
+      "Verificar Puertos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear",
+    "comment": "",
+    "translations": [
+      "Limpiar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear Log",
+    "comment": "",
+    "translations": [
+      "Limpiar Registro"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear Message List",
+    "comment": "",
+    "translations": [
+      "Limpiar Lista de Mensajes"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear Search History",
+    "comment": "",
+    "translations": [
+      "Limpiar Historial de Búsqueda"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data could not be successfully imported.",
+    "comment": "",
+    "translations": [
+      "Los datos del cliente podrían no haberse importado correctamente."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data export failed",
+    "comment": "",
+    "translations": [
+      "La exportación de los datos del cliente fallo"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data exported",
+    "comment": "",
+    "translations": [
+      "Datos del cliente exportados"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data successfully imported!",
+    "comment": "",
+    "translations": [
+      "Datos del cliente importados correctamente!"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Code Page to use to translate non-Unicode characters ",
+    "comment": "",
+    "translations": [
+      "Página de códigos que se utilizará para traducir caracteres no-Unicode "
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Connect",
+    "comment": "",
+    "translations": [
+      "Conectar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Connecting...",
+    "comment": "",
+    "translations": [
+      "Conectando..."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Data import failed",
+    "comment": "",
+    "translations": [
+      "La importación de datos fallo"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Data successfully imported",
+    "comment": "",
+    "translations": [
+      "Datos importados correctamente"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Default Colors",
+    "comment": "",
+    "translations": [
+      "Colores por Defecto"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Default Font",
+    "comment": "",
+    "translations": [
+      "Fuente por Defecto"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Default Sound:",
+    "comment": "",
+    "translations": [
+      "Sonido por Defecto:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Diagnostics",
+    "comment": "",
+    "translations": [
+      "Diagnósticos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Disconnect",
+    "comment": "",
+    "translations": [
+      "Desconectar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Don't create subfolders for single downloads",
+    "comment": "",
+    "translations": [
+      "No crear subcarpetas para las descargas individuales"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Don't create username folders",
+    "comment": "",
+    "translations": [
+      "No crear carpetas de nombres de usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Don't put downloads in Downloading and Complete folders",
+    "comment": "",
+    "translations": [
+      "No poner las descargas en las carpetas Downloading y Complete"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Download Alert:",
+    "comment": "",
+    "translations": [
+      "Alerta de Descarga:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Download Folder",
+    "comment": "",
+    "translations": [
+      "Carpeta de Descargas"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Download folders on double-click",
+    "comment": "",
+    "translations": [
+      "Descargar carpetas al hacer doble-clic"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Edit",
+    "comment": "",
+    "translations": [
+      "Editar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Enable listening ports",
+    "comment": "",
+    "translations": [
+      "Habilitar puertos de escucha"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Enable user-level logging (only for special debugging purposes)",
+    "comment": "",
+    "translations": [
+      "Habilitar el registro de nivel-de-usuario (sólo para propósitos especiales de depuración)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Error loading configuration data",
+    "comment": "",
+    "translations": [
+      "Error cargando los datos de configuración"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Everyone",
+    "comment": "",
+    "translations": [
+      "Todos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Export Client Configuration Data",
+    "comment": "",
+    "translations": [
+      "Exportar Datos de Configuración del Cliente"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Extras",
+    "comment": "",
+    "translations": [
+      "Extras"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "File Sharing",
+    "comment": "",
+    "translations": [
+      "Compartiendo Archivos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Filename extensions excluded from folder downloads:",
+    "comment": "",
+    "translations": [
+      "Extensiones de archivos excluidas de la carpeta Descargas:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Find User List Configuration File",
+    "comment": "",
+    "translations": [
+      "Buscar el Archivo de Configuración de la Lista de Usuarios"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "First open tab when starting:",
+    "comment": "",
+    "translations": [
+      "Primera pestaña abierta al iniciar:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "General",
+    "comment": "",
+    "translations": [
+      "General"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Immediately upload files smaller than",
+    "comment": "",
+    "translations": [
+      "Inmediatamente subir archivos menores que"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Import Client Configuration Data",
+    "comment": "",
+    "translations": [
+      "Importar Datos de Configuración del Cliente"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Import User List from original Soulseek client",
+    "comment": "",
+    "translations": [
+      "Importar Lista de Usuarios desde el cliente original de Soulseek"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Import could not be completed successfully.",
+    "comment": "",
+    "translations": [
+      "Importar no puede ser completado correctamente."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Importing user list from original Soulseek client",
+    "comment": "",
+    "translations": [
+      "Importando lista de usuarios desde el cliente original de Soulseek"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "In the future",
+    "comment": "",
+    "translations": [
+      "En el futuro"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Input Background",
+    "comment": "",
+    "translations": [
+      "Fondo de Entrada"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Input Text",
+    "comment": "",
+    "translations": [
+      "Texto de Entrada"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Kilobytes",
+    "comment": "",
+    "translations": [
+      "Kilobytes"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Language Setting",
+    "comment": "",
+    "translations": [
+      "Configuración de Lenguaje"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Language:",
+    "comment": "",
+    "translations": [
+      "Lenguaje:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Limit maximum megabytes of queued uploads per user",
+    "comment": "",
+    "translations": [
+      "Limitar el máximo de megabytes en cola por usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Limit maximum number of queued uploads per user",
+    "comment": "",
+    "translations": [
+      "Limitar el numero máximo de subidas en cola por usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Limit maximum number of search results per search",
+    "comment": "",
+    "translations": [
+      "Limitar el numero máximo de resultados de búsqueda por búsqueda"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Listening port",
+    "comment": "",
+    "translations": [
+      "Puerto de escucha"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Log private chat",
+    "comment": "",
+    "translations": [
+      "Registrar la charla privada"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Log room chat",
+    "comment": "",
+    "translations": [
+      "Registrar la sala de charla"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Logged In Elsewhere",
+    "comment": "",
+    "translations": [
+      "Iniciado En Otra Parte"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login",
+    "comment": "",
+    "translations": [
+      "Iniciar Sesión"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login As",
+    "comment": "",
+    "translations": [
+      "Iniciar Sesión Como"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login Failure",
+    "comment": "",
+    "translations": [
+      "Fallo al Iniciar Sesión"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login Failure: Username is Invalid",
+    "comment": "",
+    "translations": [
+      "Fallo al Iniciar Sesión: Nombre de Usuario Invalido"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login failed. Reported failure reason: %1. Please change your login settings in the Options tab and try reconnecting.",
+    "comment": "",
+    "translations": [
+      "Inicio de Sesión fallido. Razón de fallo reportada: %1. Por favor cambia tus configuraciones de inicio de sesión en la pestaña de Opciones e intenta reconectando."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login failed. The username you supplied is invalid. Please change your login settings in the Options tab and try reconnecting.",
+    "comment": "",
+    "translations": [
+      "Inicio de Sesión fallido: El nombre de usuario que has proporcionado es invalido. Por favor cambia tus configuraciones de inicio de sesión en la pestaña de Opciones e intenta reconectando."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Many Soulseek users require that you share something before downloading from them. Would you like to share a folder now?",
+    "comment": "",
+    "translations": [
+      "Muchos usuarios de Soulseek requieren que compartas algo antes de descargar algo de ellos. ¿Te gustaría compartir una carpeta ahora?"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Message User",
+    "comment": "",
+    "translations": [
+      "Enviar Mensaje al Usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Minimize to tray on close",
+    "comment": "",
+    "translations": [
+      "Minimizar a la bandeja al cerrar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "No One",
+    "comment": "",
+    "translations": [
+      "Nadie"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "No timestamps",
+    "comment": "",
+    "translations": [
+      "Sin marcas de tiempo"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Notification Sounds",
+    "comment": "",
+    "translations": [
+      "Sonidos de Notificación"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Notify when receiving private messages from",
+    "comment": "",
+    "translations": [
+      "Notificar cuando reciba mensajes privados de"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Obfuscated port is %1, if you're manually forwarding\nyour ports be sure to open it as well.",
+    "comment": "",
+    "translations": [
+      "El puerto ofuscado es %1, si estas abriendo tus puertos manualmente\nasegúrate de abrir este también."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Obfuscated port is...",
+    "comment": "",
+    "translations": [
+      "El puerto ofuscado es..."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Open Log Folder",
+    "comment": "",
+    "translations": [
+      "Abrir Carpeta de Registro"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Open groups dialog when a user is added to the list",
+    "comment": "",
+    "translations": [
+      "Abrir el dialogo de grupos cuando un usuario es agregado a la lista"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Options",
+    "comment": "",
+    "translations": [
+      "Opciones"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Password Changed",
+    "comment": "",
+    "translations": [
+      "Contraseña Cambiada"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Per message (long)",
+    "comment": "",
+    "translations": [
+      "Por mensaje (largo)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Per message (short)",
+    "comment": "",
+    "translations": [
+      "Por mensaje (corto)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Please close and restart your Soulseek client to load configuration data from the file you selected.",
+    "comment": "",
+    "translations": [
+      "Por favor cierra y reinicia tu cliente de Souseek para cargar los datos de configuración desde el archivo que seleccionaste."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Please restart your client",
+    "comment": "",
+    "translations": [
+      "Por favor reiniciar tu cliente"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Private Chat:",
+    "comment": "",
+    "translations": [
+      "Charla Privada:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Qt application style:",
+    "comment": "",
+    "translations": [
+      "Estilo de la aplicación Qt:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Rescan Shares",
+    "comment": "",
+    "translations": [
+      "Reanalizar Compartidos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Reset Size Settings",
+    "comment": "",
+    "translations": [
+      "Reiniciar Configuraciones de Tamaños"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Reset Window and Column Size Settings",
+    "comment": "",
+    "translations": [
+      "Reiniciar las Configuraciones de Tamaño de la Ventana y Columna"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Reset color settings?",
+    "comment": "",
+    "translations": [
+      "Reiniciar las configuraciones de colores?"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Room Chat:",
+    "comment": "",
+    "translations": [
+      "Sala de Charla:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Rooms",
+    "comment": "",
+    "translations": [
+      "Salas"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Save",
+    "comment": "",
+    "translations": [
+      "Guardar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Save client data every",
+    "comment": "",
+    "translations": [
+      "Guardar datos del cliente cada"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Search",
+    "comment": "",
+    "translations": [
+      "Buscar"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Application Colors",
+    "comment": "",
+    "translations": [
+      "Seleccionar Colores de la Aplicación"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Application Font",
+    "comment": "",
+    "translations": [
+      "Seleccionar Fuente de la Aplicación"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select File",
+    "comment": "",
+    "translations": [
+      "Seleccionar Archivo"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Picture",
+    "comment": "",
+    "translations": [
+      "Seleccionar Fotografía"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Wave File",
+    "comment": "",
+    "translations": [
+      "Seleccionar Archivo Wav"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select a file to load your configuration data from",
+    "comment": "",
+    "translations": [
+      "Selecciona un archivo desde el cual cargar tus datos de configuración"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select a file to write your configuration data to",
+    "comment": "",
+    "translations": [
+      "Selecciona un archivo en el cual escribir tus datos de configuración"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Send warning message to downloading users with empty shares",
+    "comment": "",
+    "translations": [
+      "Enviar un mensaje de advertencia a usuarios descargando con compartidos vacíos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Server port",
+    "comment": "",
+    "translations": [
+      "Puerto del servidor"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Set Download Folder",
+    "comment": "",
+    "translations": [
+      "Establecer Carpeta de Descarga"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Set Folder Permissions",
+    "comment": "",
+    "translations": [
+      "Establecer Permisos de la Carpeta"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Share Folder",
+    "comment": "",
+    "translations": [
+      "Compartir Carpeta"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Share a folder?",
+    "comment": "",
+    "translations": [
+      "Compartir una carpeta?"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Shared Files Rescanned",
+    "comment": "",
+    "translations": [
+      "Archivos Compartidos Reanalizados"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Shared Folders",
+    "comment": "",
+    "translations": [
+      "Carpetas Compartidas"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Shared folder",
+    "comment": "",
+    "translations": [
+      "Carpeta compartida"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show Away status in application icon",
+    "comment": "",
+    "translations": [
+      "Mostrar estado Ausente en el icono de la aplicación"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show diagnostics",
+    "comment": "",
+    "translations": [
+      "Mostrar diagnósticos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show event buttons",
+    "comment": "",
+    "translations": [
+      "Mostrar botones de evento"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show files in folder dialog when downloading folders from search results",
+    "comment": "",
+    "translations": [
+      "Mostrar archivos en el dialogo de la carpeta al descargar carpetas desde los resultados de búsqueda"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show privately shared files when browsing user shares",
+    "comment": "",
+    "translations": [
+      "Mostrar los archivos compartidos privadamente cuando se exploran los compartidos del usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show privately shared search results",
+    "comment": "",
+    "translations": [
+      "Mostrar resultados de búsqueda de compartidos privadamente"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show uploads and downloads in same tab",
+    "comment": "",
+    "translations": [
+      "Mostrar las subidas y descargas en la misma pestaña"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Size settings will be reset the next time you run the client.",
+    "comment": "",
+    "translations": [
+      "Configuraciones de tamaños serán reiniciadas la próxima ves que ejecutes el cliente."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Soulseek Client Data",
+    "comment": "",
+    "translations": [
+      "Datos del Cliente Soulseek"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "SoulseekQt",
+    "comment": "",
+    "translations": [
+      "SoulseekQt"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "SoulseekQt has been minimized to your tray. Click the tray icon to show it again, or select Quit from the tray icon menu to exit.",
+    "comment": "",
+    "translations": [
+      "SoulseekQt ha sido minimizado a tu bandeja. Haz clic en el icono de la bandeja para mostrarlo de nuevo, o seleccione Salir desde el menú del icono de la bandeja para salir."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "To import your user list, your original Soulseek client must be set not to save configuration data to the registry (under Options->General), and the hotlist.cfg file must then be located on your computer. The next dialog will ask you to navigate to the exact location of the hotlist.cfg file.",
+    "comment": "",
+    "translations": [
+      "Al importar tu lista de usuarios, tu cliente original de Soulseek debe estar configurado para no guardar la configuración de datos en el registro (bajo Opciones->General),y luego el archivo hotlist.cfg debe ser ubicado en tu equipo. El siguiente dialogo te preguntara para navegar a la localización exacta del archivo hotlist.cfg."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers",
+    "comment": "",
+    "translations": [
+      "Transferencias"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Complete",
+    "comment": "",
+    "translations": [
+      "Transferencias - Completadas"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Failed",
+    "comment": "",
+    "translations": [
+      "Transferencias - Fallidas"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - In Progress",
+    "comment": "",
+    "translations": [
+      "Transferencias - En Progreso"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Other",
+    "comment": "",
+    "translations": [
+      "Transferencias - Otras"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Paused",
+    "comment": "",
+    "translations": [
+      "Transferencias - Pausadas"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Queued",
+    "comment": "",
+    "translations": [
+      "Transferencias - En Cola"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "UI",
+    "comment": "",
+    "translations": [
+      "Interfaz del Usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Unshare Folder",
+    "comment": "",
+    "translations": [
+      "Dejar de Compartir la Carpeta"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use NAT-PMP port mapping",
+    "comment": "",
+    "translations": [
+      "Usar asignación de puertos NAT-PMP"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use UPnP port mapping",
+    "comment": "",
+    "translations": [
+      "Usar asignación de puertos UPnP"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use old-style search results (list instead of tree, applies to new search windows)",
+    "comment": "",
+    "translations": [
+      "Usar el viejo-estilo para los resultados de búsqueda (lista en lugar de árbol, se aplica a las nuevas ventanas de búsqueda)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use old-style transfers view (list instead of tree, requires a client restart to apply)",
+    "comment": "",
+    "translations": [
+      "Usar el viejo-estilo para la vista de transferencias (lista en lugar de árbol, requiere un reinicio del cliente para aplicar)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User Info",
+    "comment": "",
+    "translations": [
+      "Información del Usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User Info:",
+    "comment": "",
+    "translations": [
+      "Información del Usuario:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User List",
+    "comment": "",
+    "translations": [
+      "Lista de Usuarios"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User Online Alert:",
+    "comment": "",
+    "translations": [
+      "Alerta de Usuario En Linea:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Username",
+    "comment": "",
+    "translations": [
+      "Nombre de Usuario"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Users",
+    "comment": "",
+    "translations": [
+      "Usuarios"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Wave Files",
+    "comment": "",
+    "translations": [
+      "Archivos Wav"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Window Background",
+    "comment": "",
+    "translations": [
+      "Fondo de la Ventana"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Window Text",
+    "comment": "",
+    "translations": [
+      "Texto de la Ventana"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Wishlist Results:",
+    "comment": "",
+    "translations": [
+      "Resultados de la Lista de Deseos:"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "You can always share additional folders by clicking the Share Folder button when viewing the Options->File Sharing tab.",
+    "comment": "",
+    "translations": [
+      "Siempre puedes compartir carpetas adicionales haciendo clic en el botón Compartir Carpeta cuando se visualiza la pestaña de Opciones->Compartiendo Archivos."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "You must be disconnected from the Soulseek server to change your username.",
+    "comment": "",
+    "translations": [
+      "Debes estar desconectado del servidor de Soulseek para cambiar tu nombre de usuario."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your Soulseek account was used to log in elsewhere.",
+    "comment": "",
+    "translations": [
+      "Tu cuenta de Soulseek fue usada para iniciar en otra parte."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your client configuration data could not be loaded. Starting from scratch...",
+    "comment": "",
+    "translations": [
+      "Tus datos de configuración del cliente no pudieron ser cargados. Iniciando desde cero..."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your client data could not be successfully written to the file you selected.",
+    "comment": "",
+    "translations": [
+      "Tus datos del cliente podrían no haberse escrito correctamente en el archivo que seleccionaste."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your client data was successfully written to the file you selected.",
+    "comment": "",
+    "translations": [
+      "Tus datos del cliente fueron escritos correctamente en el archivo que seleccionaste."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your language setting will take effect next time you run SoulseekQt.",
+    "comment": "",
+    "translations": [
+      "Tu configuración de lenguaje tendrá efecto la próxima ves que ejecutes SoulseekQt."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your password was successfully changed.",
+    "comment": "",
+    "translations": [
+      "Tu contraseña fue cambiada correctamente."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "[None]",
+    "comment": "",
+    "translations": [
+      "[Nada]"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "connection attempts in",
+    "comment": "",
+    "translations": [
+      "intentos de conexión en"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "minutes",
+    "comment": "",
+    "translations": [
+      "minutos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "seconds",
+    "comment": "",
+    "translations": [
+      "segundos"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "seconds for",
+    "comment": "",
+    "translations": [
+      "segundos por"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Are you sure you want to remove ALL of your chats?",
+    "comment": "",
+    "translations": [
+      "Estás seguro de que quieres remover TODAS tus charlas?"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Are you sure you want to remove all selected chats?",
+    "comment": "",
+    "translations": [
+      "Estás seguro que quieres remove todas las charlas seleccionadas?"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Are you sure you want to remove your chat with %1?",
+    "comment": "",
+    "translations": [
+      "Estás seguro que quieres remover tu charla con %1?"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove all chats?",
+    "comment": "",
+    "translations": [
+      "Remover todas las charlas?"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove chat from list",
+    "comment": "",
+    "translations": [
+      "Remover la charla de la lista"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove chat?",
+    "comment": "",
+    "translations": [
+      "Remover charla?"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove chats from list",
+    "comment": "",
+    "translations": [
+      "Remover las charlas de la lista"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "All User List Users",
+    "comment": "",
+    "translations": [
+      "Todas las Listas de Usuarios del Usuario"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "Downloading Users",
+    "comment": "",
+    "translations": [
+      "Descargando Usuarios"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "Message Multiple Users",
+    "comment": "",
+    "translations": [
+      "Mensaje a Múltiples Usuarios"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "Send Message",
+    "comment": "",
+    "translations": [
+      "Enviar Mensaje"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "group: ",
+    "comment": "",
+    "translations": [
+      "grupo: "
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Currently Using",
+    "comment": "",
+    "translations": [
+      "Actualmente Usando"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "Dialogo"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Download",
+    "comment": "",
+    "translations": [
+      "Descargar"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Newest Available",
+    "comment": "",
+    "translations": [
+      "Más Reciente Disponible"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Skip this version",
+    "comment": "",
+    "translations": [
+      "Saltar esta versión"
+    ]
+  },
+  {
+    "context": "QObject",
+    "sourceText": "Y",
+    "comment": "",
+    "translations": [
+      "S"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Match",
+    "comment": "",
+    "translations": [
+      "Coincide"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Pause",
+    "comment": "",
+    "translations": [
+      "Pausar"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Resume",
+    "comment": "",
+    "translations": [
+      "Reanudar"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Search",
+    "comment": "",
+    "translations": [
+      "Buscar"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Activity Alert [off]",
+    "comment": "",
+    "translations": [
+      "Alerta de Actividad [apagado]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Activity Alert [on]",
+    "comment": "",
+    "translations": [
+      "Alerta de Actividad [encendido]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Auto-Join [off]",
+    "comment": "",
+    "translations": [
+      "Auto-Entrar [apagado]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Auto-Join [on]",
+    "comment": "",
+    "translations": [
+      "Auto-Entrar [encendido]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Files",
+    "comment": "",
+    "translations": [
+      "Archivos"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "K/s",
+    "comment": "",
+    "translations": [
+      "K/s"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "Usuario"
+    ]
+  },
+  {
+    "context": "RoomWallForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Accept Private Room Invitations",
+    "comment": "",
+    "translations": [
+      "Aceptar Invitaciones de Salas Privadas"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Are you SURE you want to give up your ownership of the %1 private room?",
+    "comment": "",
+    "translations": [
+      "Estas SEGURO que quieres renunciar tu propiedad de la sala privada %1?"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Are you sure you want to give up your membership to the %1 private room?",
+    "comment": "",
+    "translations": [
+      "Estas seguro que quieres renunciar tu membresía de la sala privada %1?"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Chat Log",
+    "comment": "",
+    "translations": [
+      "Registro de la Charla"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Create Room",
+    "comment": "",
+    "translations": [
+      "Crear Sala"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Enter Room",
+    "comment": "",
+    "translations": [
+      "Entrar a la Sala"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Give Up Membership",
+    "comment": "",
+    "translations": [
+      "Renunciar a la Membresía"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Give Up Room",
+    "comment": "",
+    "translations": [
+      "Renunciar a la Sala"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Give up membership?",
+    "comment": "",
+    "translations": [
+      "Renunciar a la membresía?"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "REALLY?",
+    "comment": "",
+    "translations": [
+      "EN SERIO?"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Refresh Room List",
+    "comment": "",
+    "translations": [
+      "Refrescar Lista de Salas"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Reject Private Room Invitations",
+    "comment": "",
+    "translations": [
+      "Rechazar Invitaciones de Salas Privadas"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Room Name",
+    "comment": "",
+    "translations": [
+      "Nombre de la Sala"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Room Wall",
+    "comment": "",
+    "translations": [
+      "Muro de la Sala"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Toggle Activity Alert",
+    "comment": "",
+    "translations": [
+      "Cambiar a Alerta de Actividad"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Toggle Autojoin",
+    "comment": "",
+    "translations": [
+      "Cambiar a Autoentrar"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Users",
+    "comment": "",
+    "translations": [
+      "Usuarios"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Add to Wishlist",
+    "comment": "",
+    "translations": [
+      "Agregar a la Lista de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "All",
+    "comment": "",
+    "translations": [
+      "Todo"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Attributes",
+    "comment": "",
+    "translations": [
+      "Atributos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Close All Searches",
+    "comment": "",
+    "translations": [
+      "Cerrar Todas Las Busquedas"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Disable All Wish List Searches",
+    "comment": "",
+    "translations": [
+      "Inhabilitar Todas las Búsquedas de la Listas de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Discard Repeated Results",
+    "comment": "",
+    "translations": [
+      "Descartar Resultados Repetidos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Enable All Wish List Searches",
+    "comment": "",
+    "translations": [
+      "Habilitar Todas las Búsquedas de la Lista de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Folders",
+    "comment": "",
+    "translations": [
+      "Expandir Carpetas"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Folders [off]",
+    "comment": "",
+    "translations": [
+      "Expandir Carpetas [apagado]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Folders [on]",
+    "comment": "",
+    "translations": [
+      "Expandir Carpetas [encendido]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Users",
+    "comment": "",
+    "translations": [
+      "Expandir Usuarios"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Users [off]",
+    "comment": "",
+    "translations": [
+      "Expandir Usuarios [apagado]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Users [on]",
+    "comment": "",
+    "translations": [
+      "Expandir Usuarios [encendido]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "Archivo"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "Carpeta"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Free",
+    "comment": "",
+    "translations": [
+      "Libre"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "K/s",
+    "comment": "",
+    "translations": [
+      "K/s"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Manual Search",
+    "comment": "",
+    "translations": [
+      "Búsqueda Manual"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Manual Searches",
+    "comment": "",
+    "translations": [
+      "Búsquedas Manuales"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Available",
+    "comment": "",
+    "translations": [
+      "Ordenar por Disponible"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Available [on]",
+    "comment": "",
+    "translations": [
+      "Ordenar por Disponible [encendido]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Fastest",
+    "comment": "",
+    "translations": [
+      "Ordenar por Más rápido"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Fastest [on]",
+    "comment": "",
+    "translations": [
+      "Ordenar por Más rápido [encendido]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Re-enter Search",
+    "comment": "",
+    "translations": [
+      "Re-ingresar Buscar"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Received Searches",
+    "comment": "",
+    "translations": [
+      "Búsquedas Recibidas"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Remove Wish List Search",
+    "comment": "",
+    "translations": [
+      "Remover Búsqueda de la Lista de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Remove from Wish List",
+    "comment": "",
+    "translations": [
+      "Remover de la Lista de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Room: ",
+    "comment": "",
+    "translations": [
+      "Sala:"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Search",
+    "comment": "",
+    "translations": [
+      "Buscar"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Search Stopped",
+    "comment": "",
+    "translations": [
+      "Buscar Detenido"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Search target:",
+    "comment": "",
+    "translations": [
+      "Buscar en destino:"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Show Repeated Results",
+    "comment": "",
+    "translations": [
+      "Mostrar Resultados Repetidos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "Tamaño"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Stop Search",
+    "comment": "",
+    "translations": [
+      "Detener Buscar"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "Usuario"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "User List",
+    "comment": "",
+    "translations": [
+      "Lista de Usuarios"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Wish List Item",
+    "comment": "",
+    "translations": [
+      "Articulo de la Lista de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Wish List Search",
+    "comment": "",
+    "translations": [
+      "Buscar en la Lista de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Wish List Searches",
+    "comment": "",
+    "translations": [
+      "Búsquedas de la Lista de Deseos"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Y",
+    "comment": "",
+    "translations": [
+      "S"
+    ]
+  },
+  {
+    "context": "SearchResultMenuOptions",
+    "sourceText": "Browse Folder",
+    "comment": "",
+    "translations": [
+      "Explorar Carpeta"
+    ]
+  },
+  {
+    "context": "SearchResultMenuOptions",
+    "sourceText": "Download File(s)",
+    "comment": "",
+    "translations": [
+      "Descargar Archivo(s)"
+    ]
+  },
+  {
+    "context": "SearchResultMenuOptions",
+    "sourceText": "Download Folder(s)",
+    "comment": "",
+    "translations": [
+      "Descargar Carpeta(s)"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "-- saved filters",
+    "comment": "",
+    "translations": [
+      "-- filtros guardados"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Clear",
+    "comment": "",
+    "translations": [
+      "Limpiar"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Default Filter",
+    "comment": "",
+    "translations": [
+      "Filtro por Defecto"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Discard Repeated Results",
+    "comment": "",
+    "translations": [
+      "Descartar Resultados Repetidos"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "Ayuda del Filtro"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Save Filter",
+    "comment": "",
+    "translations": [
+      "Guardar Filtro"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Y",
+    "comment": "",
+    "translations": [
+      "S"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "related searches",
+    "comment": "",
+    "translations": [
+      "búsquedas relacionadas"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "A connection could not be successfully formed to the user. If this is happening to you a lot, <a href=\"http://tools.slsknet.org/porttest.php?port=%1\">Check here</a> to make sure that your port is open.",
+    "comment": "",
+    "translations": [
+      "Una conexión al usuario podría no haberse formado correctamente. Si esto te ha estado ocurriendo mucho, <a href=\"http://tools.slsknet.org/porttest.php?port=%1\">Verifica aquí</a> para asegurarse de que tu puerto está abierto."
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Attributes",
+    "comment": "",
+    "translations": [
+      "Atributos"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Download File(s)",
+    "comment": "",
+    "translations": [
+      "Descargar Archivo(s)"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Download Folder",
+    "comment": "",
+    "translations": [
+      "Descargar Carpeta"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Expand Level",
+    "comment": "",
+    "translations": [
+      "Expandir Nivel"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Expand Level [%1]",
+    "comment": "",
+    "translations": [
+      "Expandir Nivel [%1]"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Export Share To File",
+    "comment": "",
+    "translations": [
+      "Exportar Compartidos al Archivo"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "Archivo"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "Ayuda del Filtro"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "Carpeta"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "No files returned. The user is either not sharing any files, or is sharing all of their files privately.",
+    "comment": "",
+    "translations": [
+      "No hay archivos devueltos. El usuario o no está compartiendo algún archivo o está compartiendo todos sus archivos de forma privada."
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Queue Folder Paused",
+    "comment": "",
+    "translations": [
+      "Carpeta En Cola Pausada"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Requesting file list...",
+    "comment": "",
+    "translations": [
+      "Solicitando lista de archivos..."
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "Tamaño"
+    ]
+  },
+  {
+    "context": "SharedFilesRescannedDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "Dialogo"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "Files scanned:",
+    "comment": "",
+    "translations": [
+      "Archivos Analizados:"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "Folder Scanning in Progress",
+    "comment": "",
+    "translations": [
+      "Analizando la Carpeta en Progreso"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "Last folder scanned:",
+    "comment": "",
+    "translations": [
+      "Última carpeta analizada:"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "file count",
+    "comment": "",
+    "translations": [
+      "cantidad de archivos"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "last folder",
+    "comment": "",
+    "translations": [
+      "última carpeta"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Collapse All",
+    "comment": "",
+    "translations": [
+      "Colapsar Todo"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Expand All",
+    "comment": "",
+    "translations": [
+      "Expandir Todo"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Expand Level",
+    "comment": "",
+    "translations": [
+      "Expandir Nivel"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Re-Browse User",
+    "comment": "",
+    "translations": [
+      "Re-Explorar Usuario"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Save To File",
+    "comment": "",
+    "translations": [
+      "Guardar En Archivo"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Upload to",
+    "comment": "",
+    "translations": [
+      "Subir a"
+    ]
+  },
+  {
+    "context": "SupportSoulseekDialog",
+    "sourceText": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.Lucida Grande UI'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Dear Soulseek user,</p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Soulseek is free, and does not show any advertising or include any bundled software. We rely entirely on your support to keep the system alive! As a thank you for supporting us, we offer a number of permanent and temporary perks listed on our donation page.</p></body></html>",
+    "comment": "",
+    "translations": [
+      "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.Lucida Grande UI'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Querido usuario de Soulseek,</p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Soulseek es gratuito, y no muestra publicidad alguna o incluye software integrado alguno. Nosotros confiamos enteramente en tu apoyo para mantener el sistema con vida! Como un agradecimiento por apoyarnos, nosotros ofrecemos un numero de gratificaciones permanentes y temporales listadas en nuestra página de donaciones.</p></body></html>"
+    ]
+  },
+  {
+    "context": "SupportSoulseekDialog",
+    "sourceText": "Keep Soulseek Alive!",
+    "comment": "",
+    "translations": [
+      "Mantén a Soulseek Vivo!"
+    ]
+  },
+  {
+    "context": "SupportSoulseekDialog",
+    "sourceText": "Take me there!",
+    "comment": "",
+    "translations": [
+      "Llévame allí!"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Aborted",
+    "comment": "",
+    "translations": [
+      "Abortada"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Banned",
+    "comment": "",
+    "translations": [
+      "Baneado"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Cancelled",
+    "comment": "",
+    "translations": [
+      "Cancelada"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete",
+    "comment": "",
+    "translations": [
+      "Limpiar Completada"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete Downloads",
+    "comment": "",
+    "translations": [
+      "Limpiar Descargas Completadas"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete and Aborted",
+    "comment": "",
+    "translations": [
+      "Limpiar Completada y Abortada"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete/Aborted Uploads",
+    "comment": "",
+    "translations": [
+      "Limpiar Subidas Completadas/Abortadas"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Complete",
+    "comment": "",
+    "translations": [
+      "Completada"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Connecting",
+    "comment": "",
+    "translations": [
+      "Conectando"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Denied",
+    "comment": "",
+    "translations": [
+      "Denegado"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Disallowed extension",
+    "comment": "",
+    "translations": [
+      "Extensión no permitida"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Downloading",
+    "comment": "",
+    "translations": [
+      "Descargando"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Downloads",
+    "comment": "",
+    "translations": [
+      "Descargas"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "ETA",
+    "comment": "",
+    "translations": [
+      "Tiempo Estimado Restante"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Folders",
+    "comment": "",
+    "translations": [
+      "Expandir Carpetas"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Folders [off]",
+    "comment": "",
+    "translations": [
+      "Expandir Carpetas [apagado]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Folders [on]",
+    "comment": "",
+    "translations": [
+      "Expandir Carpetas [encendido]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Users",
+    "comment": "",
+    "translations": [
+      "Expandir Usuarios"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Users [off]",
+    "comment": "",
+    "translations": [
+      "Expandir Usuarios [apagado]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Users [on]",
+    "comment": "",
+    "translations": [
+      "Expandir Usuarios [encendido]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "Archivo"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "File not shared",
+    "comment": "",
+    "translations": [
+      "Archivo no compartido"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "File read error",
+    "comment": "",
+    "translations": [
+      "Error de lectura del archivo"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Finish Uploads and Quit [off]",
+    "comment": "",
+    "translations": [
+      "Finalizar Subidas y Salir [apagado]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Finish Uploads and Quit [on]",
+    "comment": "",
+    "translations": [
+      "Finalizar Subidas y Salir [encendido]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "Carpeta"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Kbs",
+    "comment": "",
+    "translations": [
+      "Kbs"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Kilobytes Per Second",
+    "comment": "",
+    "translations": [
+      "Kilobytes Por Segundo"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Limit Download Speed to",
+    "comment": "",
+    "translations": [
+      "Limitar la Velocidad de Descarga a"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Limit Upload Speed to",
+    "comment": "",
+    "translations": [
+      "Limitar la Velocidad de Subida a"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Local Error",
+    "comment": "",
+    "translations": [
+      "Error Local"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Open Download Folder",
+    "comment": "",
+    "translations": [
+      "Abrir Carpeta de Descarga"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Paused",
+    "comment": "",
+    "translations": [
+      "Pausada"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Pending shutdown",
+    "comment": "",
+    "translations": [
+      "Cierre Pendiente"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Place",
+    "comment": "",
+    "translations": [
+      "Lugar"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Progress",
+    "comment": "",
+    "translations": [
+      "Progreso"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Queued",
+    "comment": "",
+    "translations": [
+      "En Cola"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Requesting",
+    "comment": "",
+    "translations": [
+      "Solicitando"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "Tamaño"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Status",
+    "comment": "",
+    "translations": [
+      "Estado"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Too many files",
+    "comment": "",
+    "translations": [
+      "Demasiados archivos"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Too many megabytes",
+    "comment": "",
+    "translations": [
+      "Demasiados megabytes"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Transfers",
+    "comment": "",
+    "translations": [
+      "Transferencias"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Upload Slots",
+    "comment": "",
+    "translations": [
+      "Ranuras de Subida"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Uploading",
+    "comment": "",
+    "translations": [
+      "Subiendo"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Uploads",
+    "comment": "",
+    "translations": [
+      "Subidas"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "Usuario"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Waiting for Offset",
+    "comment": "",
+    "translations": [
+      "Esperando por Offset"
+    ]
+  },
+  {
+    "context": "TypeNavigatorDialog",
+    "sourceText": "Type Navigator",
+    "comment": "",
+    "translations": [
+      "Tipo de Navegador"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Attributes",
+    "comment": "",
+    "translations": [
+      "Atributos"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Expand Level",
+    "comment": "",
+    "translations": [
+      "Expandir Nivel"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Expand Level [%1]",
+    "comment": "",
+    "translations": [
+      "Expandir Nivel [%1]"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "Archivo"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "Ayuda del Filtro"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "Carpeta"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "Tamaño"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Upload File(s)",
+    "comment": "",
+    "translations": [
+      "Subir Archivo(s)"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Upload Folder",
+    "comment": "",
+    "translations": [
+      "Subir Carpeta"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Open File",
+    "comment": "",
+    "translations": [
+      "Abrir Archivo"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Open Folder",
+    "comment": "",
+    "translations": [
+      "Abrir Carpeta"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Remove upload",
+    "comment": "",
+    "translations": [
+      "Remover Subida"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Remove uploads",
+    "comment": "",
+    "translations": [
+      "Remover Subidas"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Accept uploads from users in this group",
+    "comment": "",
+    "translations": [
+      "Aceptar subidas desde usuarios en este grupo"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Are you sure you want to delete this user group?",
+    "comment": "",
+    "translations": [
+      "Estás seguro que quieres eliminar este grupo de usuarios?"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Configure User Groups",
+    "comment": "",
+    "translations": [
+      "Configurar Grupos de Usuarios"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Defines the download priority of users belonging to this group. Users who belong to more than one group will be prioritized by their highest-ranked group.\n\nA priority of 0 will not affect the order of downloads by users of this group relative to other downloads. A priority of 1 or more will order downloads by users of this group ahead of all other downloads, except for ones with a higher priority.",
+    "comment": "",
+    "translations": [
+      "Define la prioridad de descarga de los usuarios que pertenecen a este grupo. Los usuarios que pertenecen a más de un grupo tendrán prioridad por su grupo de más alto rango.\n\nUna prioridad de 0 no afectará a la orden de descargas de los usuarios de este grupo en relación con otras descargas. Una prioridad de 1 o más ordenará descargas de los usuarios de este grupo por delante de todas las otras descargas, con excepción de los que tienen mayor prioridad."
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Delete Group",
+    "comment": "",
+    "translations": [
+      "Eliminar Grupo"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Delete group?",
+    "comment": "",
+    "translations": [
+      "Eliminar grupo?"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Download Priority",
+    "comment": "",
+    "translations": [
+      "Prioridad de Descarga"
+    ]
+  },
+  {
+    "context": "UserGroupsDialog",
+    "sourceText": "Create New Group",
+    "comment": "",
+    "translations": [
+      "Crear Nuevo Grupo"
+    ]
+  },
+  {
+    "context": "UserGroupsDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "Dialogo"
+    ]
+  },
+  {
+    "context": "UserGroupsDialog",
+    "sourceText": "User Groups for",
+    "comment": "",
+    "translations": [
+      "Grupos de Usuarios para"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "A connection could not be successfully formed to the user.",
+    "comment": "",
+    "translations": [
+      "Una conexión al usuario podría no haberse formado correctamente."
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Free to upload?",
+    "comment": "",
+    "translations": [
+      "Libre para subir?"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "No",
+    "comment": "",
+    "translations": [
+      "No"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "No user info.",
+    "comment": "",
+    "translations": [
+      "No hay información del usuario."
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Queued uploads",
+    "comment": "",
+    "translations": [
+      "Subidas en cola"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Requesting...",
+    "comment": "",
+    "translations": [
+      "Solicitando..."
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Upload slots",
+    "comment": "",
+    "translations": [
+      "Ranuras de subida"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Yes",
+    "comment": "",
+    "translations": [
+      "Sí"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Add User",
+    "comment": "",
+    "translations": [
+      "Agregar Usuario"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Configure User Groups",
+    "comment": "",
+    "translations": [
+      "Configurar Grupos de Usuarios"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Files",
+    "comment": "",
+    "translations": [
+      "Archivos"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "Forma"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Groups",
+    "comment": "",
+    "translations": [
+      "Grupos"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Ignored",
+    "comment": "",
+    "translations": [
+      "Ignorado"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "K/s",
+    "comment": "",
+    "translations": [
+      "K/s"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Message Users",
+    "comment": "",
+    "translations": [
+      "Enviar Mensaje a los Usuarios"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Note",
+    "comment": "",
+    "translations": [
+      "Nota"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Online Alerts",
+    "comment": "",
+    "translations": [
+      "Alertas En Línea"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Unshared",
+    "comment": "",
+    "translations": [
+      "No Compartido"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "Usuario"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "User Info",
+    "comment": "",
+    "translations": [
+      "Información del Usuario"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "User List",
+    "comment": "",
+    "translations": [
+      "Lista de Usuarios"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Add user note",
+    "comment": "",
+    "translations": [
+      "Agregar nota de usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Add user to list",
+    "comment": "",
+    "translations": [
+      "Agregar usuario a la lista"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Alert when user goes online",
+    "comment": "",
+    "translations": [
+      "Alertar cuando el usuario este en línea"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Browse user's files",
+    "comment": "",
+    "translations": [
+      "Explorar archivos del usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Edit user note",
+    "comment": "",
+    "translations": [
+      "Editar nota de usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Get User Info",
+    "comment": "",
+    "translations": [
+      "Obtener Información del Usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Gift Privileges",
+    "comment": "",
+    "translations": [
+      "Regalar Privilegios"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Give User Membership",
+    "comment": "",
+    "translations": [
+      "Dar Membresía al Usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Ignore user",
+    "comment": "",
+    "translations": [
+      "Ignorar al usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Make User Operator",
+    "comment": "",
+    "translations": [
+      "Hacer al Usuario Operador"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Message user",
+    "comment": "",
+    "translations": [
+      "Enviar Mensaje al Usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Private Rooms",
+    "comment": "",
+    "translations": [
+      "Salas Privadas"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Re-share files with user",
+    "comment": "",
+    "translations": [
+      "Re-compartir archivos con el usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove User's Membership",
+    "comment": "",
+    "translations": [
+      "Remover Membresía del Usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove User's Operator Status",
+    "comment": "",
+    "translations": [
+      "Remover Estado Operador del Usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove online status alert",
+    "comment": "",
+    "translations": [
+      "Remover alerta de estado en línea"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove user from list",
+    "comment": "",
+    "translations": [
+      "Remover usuario de la lista"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "See User Log",
+    "comment": "",
+    "translations": [
+      "Ver Registros del Usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Set user's groups",
+    "comment": "",
+    "translations": [
+      "Establecer grupos de usuarios"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Unignore user",
+    "comment": "",
+    "translations": [
+      "Dejar de Ignorar al usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Unshare files from user",
+    "comment": "",
+    "translations": [
+      "Dejar de compartir archivos con el usuario"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Upload to user",
+    "comment": "",
+    "translations": [
+      "Subir al usuario"
+    ]
+  },
+  {
+    "context": "UserNoteDialog",
+    "sourceText": "Clear",
+    "comment": "",
+    "translations": [
+      "Limpiar"
+    ]
+  },
+  {
+    "context": "UserNoteDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "Dialogo"
+    ]
+  },
+  {
+    "context": "UserNoteDialog",
+    "sourceText": "Save",
+    "comment": "",
+    "translations": [
+      "Guardar"
+    ]
+  }
+]

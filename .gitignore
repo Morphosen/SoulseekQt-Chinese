@@ -1,0 +1,7 @@
+test_sandbox/
+test_sandbox_audit/
+test_sandbox_edge/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4394 @@
+[
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "%1 Days Left",
+    "comment": "",
+    "translations": [
+      "剩余 %1 天"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Available",
+    "comment": "",
+    "translations": [
+      "在线"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Away",
+    "comment": "",
+    "translations": [
+      "离开"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Support Soulseek!",
+    "comment": "",
+    "translations": [
+      "赞助 Soulseek！"
+    ]
+  },
+  {
+    "context": "ActionSetToolBar",
+    "sourceText": "Thank you for supporting Soulseek!",
+    "comment": "",
+    "translations": [
+      "感谢您赞助 Soulseek！"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Add Shared Folder",
+    "comment": "",
+    "translations": [
+      "添加共享文件夹"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder accessible to all user list users",
+    "comment": "",
+    "translations": [
+      "好友列表用户均可访问此文件夹"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder accessible to everyone",
+    "comment": "",
+    "translations": [
+      "所有人均可访问此文件夹"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder accessible to specific user list groups:",
+    "comment": "",
+    "translations": [
+      "指定好友分组可访问此文件夹："
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Folder is visible to everyone",
+    "comment": "",
+    "translations": [
+      "所有人均可见此文件夹"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Select &Folder",
+    "comment": "",
+    "translations": [
+      "选择文件夹(&F)"
+    ]
+  },
+  {
+    "context": "AddSharedFolderDialog",
+    "sourceText": "Select Folder to Share",
+    "comment": "",
+    "translations": [
+      "选择要共享的文件夹"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "Add User",
+    "comment": "",
+    "translations": [
+      "添加用户"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User added to list.",
+    "comment": "",
+    "translations": [
+      "用户已添加到好友列表。"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User already in list.",
+    "comment": "",
+    "translations": [
+      "用户已在列表中。"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User name does not exist.",
+    "comment": "",
+    "translations": [
+      "用户名不存在。"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User name must not be empty.",
+    "comment": "",
+    "translations": [
+      "用户名不能为空。"
+    ]
+  },
+  {
+    "context": "AddUserDialog",
+    "sourceText": "User name:",
+    "comment": "",
+    "translations": [
+      "用户名："
+    ]
+  },
+  {
+    "context": "AdminMessageDialog",
+    "sourceText": "Sent",
+    "comment": "",
+    "translations": [
+      "已发送"
+    ]
+  },
+  {
+    "context": "AdminMessageDialog",
+    "sourceText": "SoulseekQt Admin Message",
+    "comment": "",
+    "translations": [
+      "SoulseekQt 管理员消息"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "取消"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Change",
+    "comment": "",
+    "translations": [
+      "更改"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Change Listening Port",
+    "comment": "",
+    "translations": [
+      "更改监听端口"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Change to Listening Port Pending",
+    "comment": "",
+    "translations": [
+      "监听端口更改待生效"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Changes to the listening port will take effect after a client restart.",
+    "comment": "",
+    "translations": [
+      "监听端口的更改将在重启客户端后生效。"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Invalid Port Number",
+    "comment": "",
+    "translations": [
+      "无效的端口号"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "New port:",
+    "comment": "",
+    "translations": [
+      "新端口："
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Port Number Not Changed",
+    "comment": "",
+    "translations": [
+      "端口号未更改"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Port number has not been changed.",
+    "comment": "",
+    "translations": [
+      "端口号未做任何更改。"
+    ]
+  },
+  {
+    "context": "ChangeListeningPortDialog",
+    "sourceText": "Port number must be in the range of 1 to 65535.",
+    "comment": "",
+    "translations": [
+      "端口号必须在 1 到 65535 范围内。"
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "取消"
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "Change Password",
+    "comment": "",
+    "translations": [
+      "修改密码"
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "New Password:",
+    "comment": "",
+    "translations": [
+      "新密码："
+    ]
+  },
+  {
+    "context": "ChangePasswordDialog",
+    "sourceText": "Ok",
+    "comment": "",
+    "translations": [
+      "确定"
+    ]
+  },
+  {
+    "context": "ChatForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "聊天"
+    ]
+  },
+  {
+    "context": "ChatLogForm",
+    "sourceText": "Are you sure you want to erase the contents of this log?",
+    "comment": "",
+    "translations": [
+      "确定要清除此日志的内容吗？"
+    ]
+  },
+  {
+    "context": "ChatLogForm",
+    "sourceText": "Clear log?",
+    "comment": "",
+    "translations": [
+      "清除记录？"
+    ]
+  },
+  {
+    "context": "ChatLogForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "聊天记录"
+    ]
+  },
+  {
+    "context": "ChatsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "聊天"
+    ]
+  },
+  {
+    "context": "ChatsForm",
+    "sourceText": "Message List",
+    "comment": "",
+    "translations": [
+      "消息列表"
+    ]
+  },
+  {
+    "context": "ColorSelectionDialog",
+    "sourceText": "Change",
+    "comment": "",
+    "translations": [
+      "更改"
+    ]
+  },
+  {
+    "context": "ColorSelectionDialog",
+    "sourceText": "Select Colors",
+    "comment": "",
+    "translations": [
+      "选择颜色"
+    ]
+  },
+  {
+    "context": "CompleteDownloadsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "已完成下载"
+    ]
+  },
+  {
+    "context": "CreateRoomDialog",
+    "sourceText": "Create Room",
+    "comment": "",
+    "translations": [
+      "创建房间"
+    ]
+  },
+  {
+    "context": "CreateRoomDialog",
+    "sourceText": "Create private room",
+    "comment": "",
+    "translations": [
+      "创建私密房间"
+    ]
+  },
+  {
+    "context": "CreateRoomDialog",
+    "sourceText": "Create/Enter Room",
+    "comment": "",
+    "translations": [
+      "创建/进入房间"
+    ]
+  },
+  {
+    "context": "DataDialog",
+    "sourceText": "Data",
+    "comment": "",
+    "translations": [
+      "数据"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Client data successfully dumped to file.",
+    "comment": "",
+    "translations": [
+      "客户端数据已成功转储至文件。"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Data Dump Failed",
+    "comment": "",
+    "translations": [
+      "数据转储失败"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Data Dump Succeeded",
+    "comment": "",
+    "translations": [
+      "数据转储成功"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Dump Data",
+    "comment": "",
+    "translations": [
+      "转储数据"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Error dumping client data to file.",
+    "comment": "",
+    "translations": [
+      "转储客户端数据至文件时发生错误。"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "诊断"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Logs",
+    "comment": "",
+    "translations": [
+      "日志"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Show Data",
+    "comment": "",
+    "translations": [
+      "显示数据"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Tracked Users",
+    "comment": "",
+    "translations": [
+      "已跟踪用户"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "Type Navigator",
+    "comment": "",
+    "translations": [
+      "类型导航器"
+    ]
+  },
+  {
+    "context": "DiagnosticsForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "用户"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "All files shown.",
+    "comment": "",
+    "translations": [
+      "已显示全部文件。"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "取消"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Download Files in Folder",
+    "comment": "",
+    "translations": [
+      "下载文件夹中的文件"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Download Selected",
+    "comment": "",
+    "translations": [
+      "下载选中项"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Filename",
+    "comment": "",
+    "translations": [
+      "文件名"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Queue paused",
+    "comment": "",
+    "translations": [
+      "队列已暂停"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Requesting list of files in folder...",
+    "comment": "",
+    "translations": [
+      "正在获取文件夹中的文件列表..."
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Save to subfolder:",
+    "comment": "",
+    "translations": [
+      "保存到子文件夹："
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Select All",
+    "comment": "",
+    "translations": [
+      "全选"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Select None",
+    "comment": "",
+    "translations": [
+      "全不选"
+    ]
+  },
+  {
+    "context": "DownloadFilesInFolderDialog",
+    "sourceText": "Select Visible in Search Results",
+    "comment": "",
+    "translations": [
+      "选中在搜索结果中可见的文件"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "All downloads from user complete",
+    "comment": "",
+    "translations": [
+      "该用户的所有下载完成时"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "File download completes",
+    "comment": "",
+    "translations": [
+      "单个文件下载完成时"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Folder download completes",
+    "comment": "",
+    "translations": [
+      "文件夹下载完成时"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Notify me when...",
+    "comment": "",
+    "translations": [
+      "通知我当..."
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Open File",
+    "comment": "",
+    "translations": [
+      "打开文件"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Open Folder",
+    "comment": "",
+    "translations": [
+      "打开所在文件夹"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Pause download",
+    "comment": "",
+    "translations": [
+      "暂停下载"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Pause downloads",
+    "comment": "",
+    "translations": [
+      "暂停选中的下载"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Re-run Search: ",
+    "comment": "",
+    "translations": [
+      "重新搜索："
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Remove download",
+    "comment": "",
+    "translations": [
+      "移除下载"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Remove downloads",
+    "comment": "",
+    "translations": [
+      "移除选中的下载"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Resume download",
+    "comment": "",
+    "translations": [
+      "恢复下载"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Resume downloads",
+    "comment": "",
+    "translations": [
+      "恢复选中的下载"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Retry download",
+    "comment": "",
+    "translations": [
+      "重试下载"
+    ]
+  },
+  {
+    "context": "DownloadMenuOptions",
+    "sourceText": "Retry downloads",
+    "comment": "",
+    "translations": [
+      "重试选中的下载"
+    ]
+  },
+  {
+    "context": "ExcludedExtensionsDialog",
+    "sourceText": "Excluded Download Extensions",
+    "comment": "",
+    "translations": [
+      "排除下载的文件扩展名"
+    ]
+  },
+  {
+    "context": "ExcludedExtensionsDialog",
+    "sourceText": "New Excluded Extension",
+    "comment": "",
+    "translations": [
+      "新增排除扩展名"
+    ]
+  },
+  {
+    "context": "ExcludedExtensionsDialog",
+    "sourceText": "Remove",
+    "comment": "",
+    "translations": [
+      "移除"
+    ]
+  },
+  {
+    "context": "FilterHelpDialog",
+    "sourceText": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'MS Shell Dlg 2'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Enter words into the filter box to only show combinations of folders and files that contain those words. For example entering:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">into the filter box will only show files that either contain both those words (considering the folder they are in as well.)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Prefix a word with a dash to make sure files shown </span><span style=\" font-size:12pt; font-weight:600;\">don't</span><span style=\" font-size:12pt;\"> contain the word:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container -bothersome</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Will show the same files as the first example, except for files that have &quot;bothersome&quot; in their name or in their folder name.</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">In addition, these special tokens will filter files based on certain attributes:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minbitrate</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> (show audio files with a minimum bitrate of </span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\">.)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesize</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> (show files with a minimum filesize of </span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> MB)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesinfolder</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> (show folders with at least </span><span style=\" font-size:12pt; font-style:italic;\">number</span><span style=\" font-size:12pt;\"> files in them)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">isvbr</span><span style=\" font-size:12pt;\"> (show variable bitrate audio files)</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">iscbr</span><span style=\" font-size:12pt;\"> (show constant bitrate audio files)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">(Acceptable shorthands: </span><span style=\" font-size:12pt; font-weight:600;\">mbr</span><span style=\" font-size:12pt;\"> instead of </span><span style=\" font-size:12pt; font-weight:600;\">minbitrate</span><span style=\" font-size:12pt;\">, </span><span style=\" font-size:12pt; font-weight:600;\">mfs</span><span style=\" font-size:12pt; font-weight:600; font-style:italic;\"> </span><span style=\" font-size:12pt;\">instead of </span><span style=\" font-size:12pt; font-weight:600;\">minfilesize</span><span style=\" font-size:12pt; font-style:italic;\">, </span><span style=\" font-size:12pt; font-weight:600;\">mfif</span><span style=\" font-size:12pt;\"> instead of </span><span style=\" font-size:12pt; font-weight:600;\">minfilesinfolder</span><span style=\" font-size:12pt;\">)</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">For example typing this into the filter box:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container iscbr minbitrate:320 minfilesize:10 minfilesinfolder:8</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Will show all files with 'lackluster' and 'container' in their name or folder name, that are constant bitrate encoded, of a minimum bitrate of 320, a minimum file size of 10 megabytes and that are in folders with at least 8 visible (non-filtered) files in them.</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Using shorthands, this example is identical to the one above:</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container iscbr mbr:320 mfs:10 mfif:8</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p></body></html>",
+    "comment": "",
+    "translations": [
+      "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.Lucida Grande UI'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">Soulseek 结果过滤器支持使用空格分隔的过滤词。只有包含所有过滤词的文件或文件夹才会显示。例如：</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">将仅显示文件名或所在文件夹名称中同时包含 &quot;lackluster&quot; 和 &quot;container&quot; 的文件。</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">以减号 (-) 开头的词为排除项。例如：</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container -bothersome</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">将排除名称或目录中包含 &quot;bothersome&quot; 的文件。</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">此外，支持以下高级属性过滤指令：</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minbitrate</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">数字</span><span style=\" font-size:12pt;\">（最低音频比特率）</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesize</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">数字</span><span style=\" font-size:12pt;\">（最小文件大小，单位 MB）</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">minfilesinfolder</span><span style=\" font-size:12pt;\">:</span><span style=\" font-size:12pt; font-style:italic;\">数字</span><span style=\" font-size:12pt;\">（文件夹最少文件数）</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">isvbr</span><span style=\" font-size:12pt;\">（仅显示动态比特率 VBR 音频）</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt; font-weight:600;\">iscbr</span><span style=\" font-size:12pt;\">（仅显示固定比特率 CBR 音频）</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">支持的简写：</span><span style=\" font-size:12pt; font-weight:600;\">mbr</span><span style=\" font-size:12pt;\"> 代替 minbitrate，</span><span style=\" font-size:12pt; font-weight:600;\">mfs</span><span style=\" font-size:12pt;\"> 代替 minfilesize，</span><span style=\" font-size:12pt; font-weight:600;\">mfif</span><span style=\" font-size:12pt;\"> 代替 minfilesinfolder。</span></p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-size:12pt;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">综合示例：</span></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-size:12pt;\">lackluster container iscbr mbr:320 mfs:10 mfif:8</span></p>\n</body></html>"
+    ]
+  },
+  {
+    "context": "FilterHelpDialog",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "过滤器使用帮助"
+    ]
+  },
+  {
+    "context": "FilterHelpDialog",
+    "sourceText": "Ok",
+    "comment": "",
+    "translations": [
+      "确定"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Add",
+    "comment": "",
+    "translations": [
+      "添加"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Chat Filter Words",
+    "comment": "",
+    "translations": [
+      "聊天过滤词"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Filter Words",
+    "comment": "",
+    "translations": [
+      "过滤词列表"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Filtered Messages",
+    "comment": "",
+    "translations": [
+      "已过滤消息"
+    ]
+  },
+  {
+    "context": "FilterWordsDialog",
+    "sourceText": "Remove",
+    "comment": "",
+    "translations": [
+      "移除"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Gift",
+    "comment": "",
+    "translations": [
+      "赠送"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Gift Privileges",
+    "comment": "",
+    "translations": [
+      "赠送特权"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Gift Privileges to",
+    "comment": "",
+    "translations": [
+      "赠送特权给"
+    ]
+  },
+  {
+    "context": "GiftPrivilegesDialog",
+    "sourceText": "Number of days to gift",
+    "comment": "",
+    "translations": [
+      "赠送天数"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.SF NS Text'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Login failed due to a wrong username/password combination. If you haven't logged in in a while, it's possible your username was recycled and taken by another user. Please try logging in with a different username and password using the button below, or via the 'Login As' button above the Options-&gt;Login tab.</p></body></html>",
+    "comment": "",
+    "translations": [
+      "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.SF NS Text'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p align=\"center\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">登录失败：用户名或密码错误。如果您很长时间未登录，您的用户名可能已被系统回收并被其他用户占用。请使用下方的按钮，或通过“选项-&gt;登录”标签页上方的“登录为”按钮，使用其他用户名和密码重试。</p></body></html>"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "Invalid Username and Password",
+    "comment": "",
+    "translations": [
+      "用户名或密码错误"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "Log In with Different Username/Password",
+    "comment": "",
+    "translations": [
+      "使用其他用户名/密码登录"
+    ]
+  },
+  {
+    "context": "InvalidPasswordDialog",
+    "sourceText": "Ok",
+    "comment": "",
+    "translations": [
+      "确定"
+    ]
+  },
+  {
+    "context": "ItemLogDialog",
+    "sourceText": "Item Log",
+    "comment": "",
+    "translations": [
+      "条目日志"
+    ]
+  },
+  {
+    "context": "LogForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "日志"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Cancel",
+    "comment": "",
+    "translations": [
+      "取消"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Login",
+    "comment": "",
+    "translations": [
+      "登录"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Login As...",
+    "comment": "",
+    "translations": [
+      "登录为..."
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Password",
+    "comment": "",
+    "translations": [
+      "密码"
+    ]
+  },
+  {
+    "context": "LoginAsDialog",
+    "sourceText": "Username",
+    "comment": "",
+    "translations": [
+      "用户名"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "%1 files added.",
+    "comment": "",
+    "translations": [
+      "已添加 %1 个文件。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "%1 files removed.",
+    "comment": "",
+    "translations": [
+      "已移除 %1 个文件。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "&Connect",
+    "comment": "",
+    "translations": [
+      "连接(&C)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "&Data",
+    "comment": "",
+    "translations": [
+      "数据(&D)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "&Disconnect",
+    "comment": "",
+    "translations": [
+      "断开连接(&D)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Accept uploads from all user list users",
+    "comment": "",
+    "translations": [
+      "接受所有好友列表用户的上传"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Accessible to",
+    "comment": "",
+    "translations": [
+      "访问权限："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Activity based",
+    "comment": "",
+    "translations": [
+      "按活跃度"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Add User",
+    "comment": "",
+    "translations": [
+      "添加用户"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Are you sure you want to reset your client's color settings?",
+    "comment": "",
+    "translations": [
+      "确定要重置客户端的颜色外观设置吗？"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Auto-expand newly browsed shares",
+    "comment": "",
+    "translations": [
+      "自动展开新浏览的用户共享目录"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Automatically disable listening ports after",
+    "comment": "",
+    "translations": [
+      "在此失败尝试次数后自动关闭监听端口："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Automatically toggle away mode when idle",
+    "comment": "",
+    "translations": [
+      "空闲时自动切换为离开模式"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Browse",
+    "comment": "",
+    "translations": [
+      "浏览"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Browse User's Files",
+    "comment": "",
+    "translations": [
+      "浏览用户共享文件"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Browsed Share:",
+    "comment": "",
+    "translations": [
+      "浏览用户共享："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Button Background",
+    "comment": "",
+    "translations": [
+      "按钮背景色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Button Text",
+    "comment": "",
+    "translations": [
+      "按钮文字颜色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Cannot change username while online",
+    "comment": "",
+    "translations": [
+      "在线时无法更改用户名"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Change Listening Port",
+    "comment": "",
+    "translations": [
+      "更改监听端口"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Change Password",
+    "comment": "",
+    "translations": [
+      "修改密码"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat",
+    "comment": "",
+    "translations": [
+      "聊天"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Own Messages",
+    "comment": "",
+    "translations": [
+      "聊天 - 自己的消息"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Statuses",
+    "comment": "",
+    "translations": [
+      "聊天 - 状态消息"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Timestamps",
+    "comment": "",
+    "translations": [
+      "聊天 - 时间戳"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat - Usernames",
+    "comment": "",
+    "translations": [
+      "聊天 - 用户名"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat Filter Words",
+    "comment": "",
+    "translations": [
+      "聊天过滤词"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat Log",
+    "comment": "",
+    "translations": [
+      "聊天记录"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Chat timestamps:",
+    "comment": "",
+    "translations": [
+      "聊天时间戳："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Check Ports",
+    "comment": "",
+    "translations": [
+      "检查端口"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear",
+    "comment": "",
+    "translations": [
+      "清除"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear Log",
+    "comment": "",
+    "translations": [
+      "清除日志"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear Message List",
+    "comment": "",
+    "translations": [
+      "清除消息列表"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Clear Search History",
+    "comment": "",
+    "translations": [
+      "清除搜索历史"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data could not be successfully imported.",
+    "comment": "",
+    "translations": [
+      "未能成功导入客户端配置数据。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data export failed",
+    "comment": "",
+    "translations": [
+      "客户端数据导出失败"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data exported",
+    "comment": "",
+    "translations": [
+      "客户端数据已成功导出"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Client data successfully imported!",
+    "comment": "",
+    "translations": [
+      "客户端数据已成功导入！"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Code Page to use to translate non-Unicode characters ",
+    "comment": "",
+    "translations": [
+      "用于转换非 Unicode 字符的代码页："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Connect",
+    "comment": "",
+    "translations": [
+      "连接"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Connecting...",
+    "comment": "",
+    "translations": [
+      "正在连接..."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Data import failed",
+    "comment": "",
+    "translations": [
+      "数据导入失败"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Data successfully imported",
+    "comment": "",
+    "translations": [
+      "数据导入成功"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Default Colors",
+    "comment": "",
+    "translations": [
+      "恢复默认颜色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Default Font",
+    "comment": "",
+    "translations": [
+      "恢复默认字体"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Default Sound:",
+    "comment": "",
+    "translations": [
+      "默认提示音："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Diagnostics",
+    "comment": "",
+    "translations": [
+      "诊断调试"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Disconnect",
+    "comment": "",
+    "translations": [
+      "断开连接"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Don't create subfolders for single downloads",
+    "comment": "",
+    "translations": [
+      "单个文件下载不创建子文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Don't create username folders",
+    "comment": "",
+    "translations": [
+      "不创建以用户名命名的文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Don't put downloads in Downloading and Complete folders",
+    "comment": "",
+    "translations": [
+      "不将下载分为 Downloading 和 Complete 文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Download Alert:",
+    "comment": "",
+    "translations": [
+      "下载完成提醒："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Download Folder",
+    "comment": "",
+    "translations": [
+      "下载主文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Download folders on double-click",
+    "comment": "",
+    "translations": [
+      "双击文件夹直接开始下载"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Edit",
+    "comment": "",
+    "translations": [
+      "编辑"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Enable listening ports",
+    "comment": "",
+    "translations": [
+      "启用监听端口"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Enable user-level logging (only for special debugging purposes)",
+    "comment": "",
+    "translations": [
+      "启用用户级别日志记录（仅供特殊排错调试使用）"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Error loading configuration data",
+    "comment": "",
+    "translations": [
+      "加载配置数据时出错"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Everyone",
+    "comment": "",
+    "translations": [
+      "所有人"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Export Client Configuration Data",
+    "comment": "",
+    "translations": [
+      "导出客户端配置数据"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Extras",
+    "comment": "",
+    "translations": [
+      "扩展功能"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "File Sharing",
+    "comment": "",
+    "translations": [
+      "文件共享"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Filename extensions excluded from folder downloads:",
+    "comment": "",
+    "translations": [
+      "文件夹下载时排除的文件扩展名："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Find User List Configuration File",
+    "comment": "",
+    "translations": [
+      "查找好友列表配置文件"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "First open tab when starting:",
+    "comment": "",
+    "translations": [
+      "启动时默认打开的标签页："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "General",
+    "comment": "",
+    "translations": [
+      "常规设置"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Immediately upload files smaller than",
+    "comment": "",
+    "translations": [
+      "立即上传小于以下大小的文件："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Import Client Configuration Data",
+    "comment": "",
+    "translations": [
+      "导入客户端配置数据"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Import User List from original Soulseek client",
+    "comment": "",
+    "translations": [
+      "从原版 Soulseek 客户端导入好友列表"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Import could not be completed successfully.",
+    "comment": "",
+    "translations": [
+      "未能成功完成导入。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Importing user list from original Soulseek client",
+    "comment": "",
+    "translations": [
+      "正在从原版 Soulseek 客户端导入好友列表"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "In the future",
+    "comment": "",
+    "translations": [
+      "在未来的时间"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Input Background",
+    "comment": "",
+    "translations": [
+      "输入框背景色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Input Text",
+    "comment": "",
+    "translations": [
+      "输入框文字颜色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Kilobytes",
+    "comment": "",
+    "translations": [
+      "KB"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Language Setting",
+    "comment": "",
+    "translations": [
+      "语言设置"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Language:",
+    "comment": "",
+    "translations": [
+      "界面语言："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Limit maximum megabytes of queued uploads per user",
+    "comment": "",
+    "translations": [
+      "限制每位用户排队上传的最大容量 (MB)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Limit maximum number of queued uploads per user",
+    "comment": "",
+    "translations": [
+      "限制每位用户排队上传的最大文件数"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Limit maximum number of search results per search",
+    "comment": "",
+    "translations": [
+      "限制单次搜索返回的最大结果数"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Listening port",
+    "comment": "",
+    "translations": [
+      "监听端口"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Log private chat",
+    "comment": "",
+    "translations": [
+      "记录私聊日志"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Log room chat",
+    "comment": "",
+    "translations": [
+      "记录聊天室日志"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Logged In Elsewhere",
+    "comment": "",
+    "translations": [
+      "账号在其他位置登录"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login",
+    "comment": "",
+    "translations": [
+      "登录设置"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login As",
+    "comment": "",
+    "translations": [
+      "登录为"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login Failure",
+    "comment": "",
+    "translations": [
+      "登录失败"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login Failure: Username is Invalid",
+    "comment": "",
+    "translations": [
+      "登录失败：用户名无效"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login failed. Reported failure reason: %1. Please change your login settings in the Options tab and try reconnecting.",
+    "comment": "",
+    "translations": [
+      "登录失败。服务器返回的原因：%1。请在“选项”标签页中更改登录设置后重新连接。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Login failed. The username you supplied is invalid. Please change your login settings in the Options tab and try reconnecting.",
+    "comment": "",
+    "translations": [
+      "登录失败。您提供的用户名无效。请在“选项”标签页中更改登录设置后重新连接。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Many Soulseek users require that you share something before downloading from them. Would you like to share a folder now?",
+    "comment": "",
+    "translations": [
+      "许多 Soulseek 用户要求在从他们那里下载前必须共享文件。您现在要共享一个文件夹吗？"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Message User",
+    "comment": "",
+    "translations": [
+      "发送私聊"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Minimize to tray on close",
+    "comment": "",
+    "translations": [
+      "点击关闭窗口时最小化到系统托盘"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "No One",
+    "comment": "",
+    "translations": [
+      "无 (不通知)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "No timestamps",
+    "comment": "",
+    "translations": [
+      "不显示时间戳"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Notification Sounds",
+    "comment": "",
+    "translations": [
+      "通知提示音"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Notify when receiving private messages from",
+    "comment": "",
+    "translations": [
+      "当收到以下用户的私聊时发出通知："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Obfuscated port is %1, if you're manually forwarding\nyour ports be sure to open it as well.",
+    "comment": "",
+    "translations": [
+      "混淆端口为 %1，如果您手动进行端口映射/转发，\n请务必同时开放此端口。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Obfuscated port is...",
+    "comment": "",
+    "translations": [
+      "混淆端口详情..."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Open Log Folder",
+    "comment": "",
+    "translations": [
+      "打开日志文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Open groups dialog when a user is added to the list",
+    "comment": "",
+    "translations": [
+      "当用户添加到列表时弹出分组对话框"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Options",
+    "comment": "",
+    "translations": [
+      "选项设置"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Password Changed",
+    "comment": "",
+    "translations": [
+      "密码已修改"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Per message (long)",
+    "comment": "",
+    "translations": [
+      "每条消息显示完整时间戳"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Per message (short)",
+    "comment": "",
+    "translations": [
+      "每条消息显示简短时间戳"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Please close and restart your Soulseek client to load configuration data from the file you selected.",
+    "comment": "",
+    "translations": [
+      "请关闭并重启 Soulseek 客户端，以从所选文件中载入配置数据。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Please restart your client",
+    "comment": "",
+    "translations": [
+      "请重启客户端"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Private Chat:",
+    "comment": "",
+    "translations": [
+      "私聊消息提示音："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Qt application style:",
+    "comment": "",
+    "translations": [
+      "Qt 应用程序界面风格："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Rescan Shares",
+    "comment": "",
+    "translations": [
+      "重新扫描共享"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Reset Size Settings",
+    "comment": "",
+    "translations": [
+      "重置尺寸设置"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Reset Window and Column Size Settings",
+    "comment": "",
+    "translations": [
+      "重置窗口与列表列宽尺寸设置"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Reset color settings?",
+    "comment": "",
+    "translations": [
+      "确认重置颜色外观设置？"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Room Chat:",
+    "comment": "",
+    "translations": [
+      "聊天室消息提示音："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Rooms",
+    "comment": "",
+    "translations": [
+      "聊天室"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Save",
+    "comment": "",
+    "translations": [
+      "保存"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Save client data every",
+    "comment": "",
+    "translations": [
+      "自动保存客户端数据：每"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Search",
+    "comment": "",
+    "translations": [
+      "搜索"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Application Colors",
+    "comment": "",
+    "translations": [
+      "自定义应用程序界面颜色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Application Font",
+    "comment": "",
+    "translations": [
+      "选择应用程序界面字体"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select File",
+    "comment": "",
+    "translations": [
+      "选择文件"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Picture",
+    "comment": "",
+    "translations": [
+      "选择头像图片"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select Wave File",
+    "comment": "",
+    "translations": [
+      "选择 WAV 音效文件"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select a file to load your configuration data from",
+    "comment": "",
+    "translations": [
+      "选择要从中加载配置数据的文件"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Select a file to write your configuration data to",
+    "comment": "",
+    "translations": [
+      "选择要将配置数据导出到的文件"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Send warning message to downloading users with empty shares",
+    "comment": "",
+    "translations": [
+      "向零共享的下载用户自动发送提醒消息"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Server port",
+    "comment": "",
+    "translations": [
+      "服务器端口"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Set Download Folder",
+    "comment": "",
+    "translations": [
+      "设置下载目录"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Set Folder Permissions",
+    "comment": "",
+    "translations": [
+      "设置文件夹访问权限"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Share Folder",
+    "comment": "",
+    "translations": [
+      "共享文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Share a folder?",
+    "comment": "",
+    "translations": [
+      "共享文件夹？"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Shared Files Rescanned",
+    "comment": "",
+    "translations": [
+      "共享文件已重新扫描"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Shared Folders",
+    "comment": "",
+    "translations": [
+      "已共享的文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Shared folder",
+    "comment": "",
+    "translations": [
+      "共享文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show Away status in application icon",
+    "comment": "",
+    "translations": [
+      "在应用程序图标上显示离开状态"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show diagnostics",
+    "comment": "",
+    "translations": [
+      "显示诊断标签页"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show event buttons",
+    "comment": "",
+    "translations": [
+      "显示事件通知按钮"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show files in folder dialog when downloading folders from search results",
+    "comment": "",
+    "translations": [
+      "从搜索结果下载文件夹时弹出文件选择对话框"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show privately shared files when browsing user shares",
+    "comment": "",
+    "translations": [
+      "浏览用户共享时显示私密共享的文件"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show privately shared search results",
+    "comment": "",
+    "translations": [
+      "显示私密共享的搜索结果"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Show uploads and downloads in same tab",
+    "comment": "",
+    "translations": [
+      "在同一标签页中同时显示上传和下载"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Size settings will be reset the next time you run the client.",
+    "comment": "",
+    "translations": [
+      "窗口和列宽尺寸设置将在下次启动客户端时恢复默认。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Soulseek Client Data",
+    "comment": "",
+    "translations": [
+      "Soulseek 客户端数据"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "SoulseekQt",
+    "comment": "",
+    "translations": [
+      "SoulseekQt"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "SoulseekQt has been minimized to your tray. Click the tray icon to show it again, or select Quit from the tray icon menu to exit.",
+    "comment": "",
+    "translations": [
+      "SoulseekQt 已最小化到系统托盘。点击托盘图标可重新显示，或在托盘菜单中选择退出。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "To import your user list, your original Soulseek client must be set not to save configuration data to the registry (under Options->General), and the hotlist.cfg file must then be located on your computer. The next dialog will ask you to navigate to the exact location of the hotlist.cfg file.",
+    "comment": "",
+    "translations": [
+      "要导入好友列表，您的原版 Soulseek 客户端必须设置为不将配置保存到注册表（位于 Options->General），且 hotlist.cfg 文件需位于您的电脑中。接下来的对话框将引导您选择 hotlist.cfg 文件的具体位置。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers",
+    "comment": "",
+    "translations": [
+      "传输"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Complete",
+    "comment": "",
+    "translations": [
+      "传输 - 已完成"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Failed",
+    "comment": "",
+    "translations": [
+      "传输 - 失败"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - In Progress",
+    "comment": "",
+    "translations": [
+      "传输 - 进行中"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Other",
+    "comment": "",
+    "translations": [
+      "传输 - 其他"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Paused",
+    "comment": "",
+    "translations": [
+      "传输 - 已暂停"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Transfers - Queued",
+    "comment": "",
+    "translations": [
+      "传输 - 排队中"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "UI",
+    "comment": "",
+    "translations": [
+      "用户界面"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Unshare Folder",
+    "comment": "",
+    "translations": [
+      "取消共享文件夹"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use NAT-PMP port mapping",
+    "comment": "",
+    "translations": [
+      "使用 NAT-PMP 自动端口映射"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use UPnP port mapping",
+    "comment": "",
+    "translations": [
+      "使用 UPnP 自动端口映射"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use old-style search results (list instead of tree, applies to new search windows)",
+    "comment": "",
+    "translations": [
+      "使用传统搜索结果视图（列表样式代替树状目录，对新搜索窗口生效）"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Use old-style transfers view (list instead of tree, requires a client restart to apply)",
+    "comment": "",
+    "translations": [
+      "使用传统传输视图（列表样式代替树状目录，需重启客户端生效）"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User Info",
+    "comment": "",
+    "translations": [
+      "用户信息"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User Info:",
+    "comment": "",
+    "translations": [
+      "用户信息："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User List",
+    "comment": "",
+    "translations": [
+      "好友列表"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "User Online Alert:",
+    "comment": "",
+    "translations": [
+      "用户上线提醒音："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Username",
+    "comment": "",
+    "translations": [
+      "用户名"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Users",
+    "comment": "",
+    "translations": [
+      "好友"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Wave Files",
+    "comment": "",
+    "translations": [
+      "WAV 音频文件 (*.wav)"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Window Background",
+    "comment": "",
+    "translations": [
+      "窗口背景色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Window Text",
+    "comment": "",
+    "translations": [
+      "窗口文字颜色"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Wishlist Results:",
+    "comment": "",
+    "translations": [
+      "心愿单搜索匹配提醒音："
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "You can always share additional folders by clicking the Share Folder button when viewing the Options->File Sharing tab.",
+    "comment": "",
+    "translations": [
+      "您可以随时在“选项 -> 文件共享”标签页中点击“共享文件夹”按钮来共享更多目录。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "You must be disconnected from the Soulseek server to change your username.",
+    "comment": "",
+    "translations": [
+      "您必须先断开与 Soulseek 服务器的连接才能修改用户名。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your Soulseek account was used to log in elsewhere.",
+    "comment": "",
+    "translations": [
+      "您的 Soulseek 账号已在其他客户端登录。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your client configuration data could not be loaded. Starting from scratch...",
+    "comment": "",
+    "translations": [
+      "无法加载客户端配置数据，将从头初始化..."
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your client data could not be successfully written to the file you selected.",
+    "comment": "",
+    "translations": [
+      "客户端数据未能成功写入到您选择的文件中。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your client data was successfully written to the file you selected.",
+    "comment": "",
+    "translations": [
+      "客户端数据已成功写入到您选择的文件中。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your language setting will take effect next time you run SoulseekQt.",
+    "comment": "",
+    "translations": [
+      "语言设置将在下次启动 SoulseekQt 时生效。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "Your password was successfully changed.",
+    "comment": "",
+    "translations": [
+      "您的密码已成功修改。"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "[None]",
+    "comment": "",
+    "translations": [
+      "[无]"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "connection attempts in",
+    "comment": "",
+    "translations": [
+      "次连接尝试在"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "minutes",
+    "comment": "",
+    "translations": [
+      "分钟内"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "seconds",
+    "comment": "",
+    "translations": [
+      "秒"
+    ]
+  },
+  {
+    "context": "MainWindow",
+    "sourceText": "seconds for",
+    "comment": "",
+    "translations": [
+      "秒内进行"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Are you sure you want to remove ALL of your chats?",
+    "comment": "",
+    "translations": [
+      "确定要删除所有私聊对话吗？"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Are you sure you want to remove all selected chats?",
+    "comment": "",
+    "translations": [
+      "确定要删除所有选中的私聊对话吗？"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Are you sure you want to remove your chat with %1?",
+    "comment": "",
+    "translations": [
+      "确定要删除与 %1 的私聊对话吗？"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "消息列表"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove all chats?",
+    "comment": "",
+    "translations": [
+      "删除所有对话？"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove chat from list",
+    "comment": "",
+    "translations": [
+      "从列表中移除私聊"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove chat?",
+    "comment": "",
+    "translations": [
+      "删除私聊？"
+    ]
+  },
+  {
+    "context": "MessageListForm",
+    "sourceText": "Remove chats from list",
+    "comment": "",
+    "translations": [
+      "从列表中移除选中的私聊"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "All User List Users",
+    "comment": "",
+    "translations": [
+      "好友列表中的全部用户"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "Downloading Users",
+    "comment": "",
+    "translations": [
+      "正在下载文件的用户"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "Message Multiple Users",
+    "comment": "",
+    "translations": [
+      "向多个用户群发消息"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "Send Message",
+    "comment": "",
+    "translations": [
+      "发送消息"
+    ]
+  },
+  {
+    "context": "MessageUsersDialog",
+    "sourceText": "group: ",
+    "comment": "",
+    "translations": [
+      "分组："
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Currently Using",
+    "comment": "",
+    "translations": [
+      "当前正在使用"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "新版本提示"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Download",
+    "comment": "",
+    "translations": [
+      "前往下载"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Newest Available",
+    "comment": "",
+    "translations": [
+      "最新可用版本"
+    ]
+  },
+  {
+    "context": "NewVersionDialog",
+    "sourceText": "Skip this version",
+    "comment": "",
+    "translations": [
+      "跳过此版本"
+    ]
+  },
+  {
+    "context": "QObject",
+    "sourceText": "Y",
+    "comment": "",
+    "translations": [
+      "是"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "收到的搜索请求"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Match",
+    "comment": "",
+    "translations": [
+      "匹配数"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Pause",
+    "comment": "",
+    "translations": [
+      "暂停"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Resume",
+    "comment": "",
+    "translations": [
+      "恢复"
+    ]
+  },
+  {
+    "context": "ReceivedSearchesForm",
+    "sourceText": "Search",
+    "comment": "",
+    "translations": [
+      "搜索词"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Activity Alert [off]",
+    "comment": "",
+    "translations": [
+      "活跃提醒 [关]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Activity Alert [on]",
+    "comment": "",
+    "translations": [
+      "活跃提醒 [开]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Auto-Join [off]",
+    "comment": "",
+    "translations": [
+      "自动加入 [关]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Auto-Join [on]",
+    "comment": "",
+    "translations": [
+      "自动加入 [开]"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Files",
+    "comment": "",
+    "translations": [
+      "文件数"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "聊天室"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "K/s",
+    "comment": "",
+    "translations": [
+      "速度 (KB/s)"
+    ]
+  },
+  {
+    "context": "RoomForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "用户名"
+    ]
+  },
+  {
+    "context": "RoomWallForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "房间留言板"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Accept Private Room Invitations",
+    "comment": "",
+    "translations": [
+      "接受私密房间邀请"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Are you SURE you want to give up your ownership of the %1 private room?",
+    "comment": "",
+    "translations": [
+      "您确定要放弃私密房间 %1 的所有权吗？"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Are you sure you want to give up your membership to the %1 private room?",
+    "comment": "",
+    "translations": [
+      "您确定要退出私密房间 %1 吗？"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Chat Log",
+    "comment": "",
+    "translations": [
+      "聊天记录"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Create Room",
+    "comment": "",
+    "translations": [
+      "创建房间"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Enter Room",
+    "comment": "",
+    "translations": [
+      "进入房间"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "房间列表"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Give Up Membership",
+    "comment": "",
+    "translations": [
+      "退出房间"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Give Up Room",
+    "comment": "",
+    "translations": [
+      "放弃房间所有权"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Give up membership?",
+    "comment": "",
+    "translations": [
+      "确认退出房间？"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "REALLY?",
+    "comment": "",
+    "translations": [
+      "确定放弃？"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Refresh Room List",
+    "comment": "",
+    "translations": [
+      "刷新房间列表"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Reject Private Room Invitations",
+    "comment": "",
+    "translations": [
+      "拒绝私密房间邀请"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Room Name",
+    "comment": "",
+    "translations": [
+      "房间名称"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Room Wall",
+    "comment": "",
+    "translations": [
+      "房间留言板"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Toggle Activity Alert",
+    "comment": "",
+    "translations": [
+      "切换活跃提醒"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Toggle Autojoin",
+    "comment": "",
+    "translations": [
+      "切换自动加入"
+    ]
+  },
+  {
+    "context": "RoomsForm",
+    "sourceText": "Users",
+    "comment": "",
+    "translations": [
+      "在线人数"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Add to Wishlist",
+    "comment": "",
+    "translations": [
+      "添加到心愿单"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "All",
+    "comment": "",
+    "translations": [
+      "全部"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Attributes",
+    "comment": "",
+    "translations": [
+      "属性"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Close All Searches",
+    "comment": "",
+    "translations": [
+      "关闭所有搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Disable All Wish List Searches",
+    "comment": "",
+    "translations": [
+      "禁用所有心愿单搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Discard Repeated Results",
+    "comment": "",
+    "translations": [
+      "忽略重复搜索结果"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Enable All Wish List Searches",
+    "comment": "",
+    "translations": [
+      "启用所有心愿单搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Folders",
+    "comment": "",
+    "translations": [
+      "展开文件夹"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Folders [off]",
+    "comment": "",
+    "translations": [
+      "展开文件夹 [关]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Folders [on]",
+    "comment": "",
+    "translations": [
+      "展开文件夹 [开]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Users",
+    "comment": "",
+    "translations": [
+      "展开用户"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Users [off]",
+    "comment": "",
+    "translations": [
+      "展开用户 [关]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Expand Users [on]",
+    "comment": "",
+    "translations": [
+      "展开用户 [开]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "文件"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "文件夹"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Free",
+    "comment": "",
+    "translations": [
+      "空闲"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "K/s",
+    "comment": "",
+    "translations": [
+      "速度 (KB/s)"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Manual Search",
+    "comment": "",
+    "translations": [
+      "手动搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Manual Searches",
+    "comment": "",
+    "translations": [
+      "手动搜索结果"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Available",
+    "comment": "",
+    "translations": [
+      "按空闲优先排序"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Available [on]",
+    "comment": "",
+    "translations": [
+      "按空闲优先排序 [开]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Fastest",
+    "comment": "",
+    "translations": [
+      "按最快速度排序"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Order by Fastest [on]",
+    "comment": "",
+    "translations": [
+      "按最快速度排序 [开]"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Re-enter Search",
+    "comment": "",
+    "translations": [
+      "重新提交搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Received Searches",
+    "comment": "",
+    "translations": [
+      "收到的搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Remove Wish List Search",
+    "comment": "",
+    "translations": [
+      "移除心愿单搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Remove from Wish List",
+    "comment": "",
+    "translations": [
+      "从心愿单中移除"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Room: ",
+    "comment": "",
+    "translations": [
+      "房间："
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Search",
+    "comment": "",
+    "translations": [
+      "搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Search Stopped",
+    "comment": "",
+    "translations": [
+      "搜索已停止"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Search target:",
+    "comment": "",
+    "translations": [
+      "搜索范围："
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Show Repeated Results",
+    "comment": "",
+    "translations": [
+      "显示重复结果"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "大小"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Stop Search",
+    "comment": "",
+    "translations": [
+      "停止搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "用户名"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "User List",
+    "comment": "",
+    "translations": [
+      "好友列表"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Wish List Item",
+    "comment": "",
+    "translations": [
+      "心愿单条目"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Wish List Search",
+    "comment": "",
+    "translations": [
+      "心愿单搜索"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Wish List Searches",
+    "comment": "",
+    "translations": [
+      "心愿单搜索结果"
+    ]
+  },
+  {
+    "context": "SearchForm",
+    "sourceText": "Y",
+    "comment": "",
+    "translations": [
+      "是"
+    ]
+  },
+  {
+    "context": "SearchResultMenuOptions",
+    "sourceText": "Browse Folder",
+    "comment": "",
+    "translations": [
+      "浏览文件夹"
+    ]
+  },
+  {
+    "context": "SearchResultMenuOptions",
+    "sourceText": "Download File(s)",
+    "comment": "",
+    "translations": [
+      "下载选中的文件"
+    ]
+  },
+  {
+    "context": "SearchResultMenuOptions",
+    "sourceText": "Download Folder(s)",
+    "comment": "",
+    "translations": [
+      "下载选中的文件夹"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "-- saved filters",
+    "comment": "",
+    "translations": [
+      "-- 已保存的过滤器"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Clear",
+    "comment": "",
+    "translations": [
+      "清除"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Default Filter",
+    "comment": "",
+    "translations": [
+      "默认过滤器"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Discard Repeated Results",
+    "comment": "",
+    "translations": [
+      "忽略重复结果"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "过滤器帮助"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "搜索结果"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Save Filter",
+    "comment": "",
+    "translations": [
+      "保存过滤器"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "Y",
+    "comment": "",
+    "translations": [
+      "是"
+    ]
+  },
+  {
+    "context": "SearchResultsForm",
+    "sourceText": "related searches",
+    "comment": "",
+    "translations": [
+      "相关搜索"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "A connection could not be successfully formed to the user. If this is happening to you a lot, <a href=\"http://tools.slsknet.org/porttest.php?port=%1\">Check here</a> to make sure that your port is open.",
+    "comment": "",
+    "translations": [
+      "无法成功连接到该用户。如果频繁出现此问题，请<a href=\"http://tools.slsknet.org/porttest.php?port=%1\">点击此处测试</a>确保您的端口已开放。"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Attributes",
+    "comment": "",
+    "translations": [
+      "属性"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Download File(s)",
+    "comment": "",
+    "translations": [
+      "下载文件"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Download Folder",
+    "comment": "",
+    "translations": [
+      "下载文件夹"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Expand Level",
+    "comment": "",
+    "translations": [
+      "展开层级"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Expand Level [%1]",
+    "comment": "",
+    "translations": [
+      "展开层级 [%1]"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Export Share To File",
+    "comment": "",
+    "translations": [
+      "导出共享列表至文件"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "文件"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "过滤器帮助"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "文件夹"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "共享浏览"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "No files returned. The user is either not sharing any files, or is sharing all of their files privately.",
+    "comment": "",
+    "translations": [
+      "未返回任何文件。该用户可能未共享任何文件，或将全部文件设为了私密共享。"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Queue Folder Paused",
+    "comment": "",
+    "translations": [
+      "加入暂停队列"
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Requesting file list...",
+    "comment": "",
+    "translations": [
+      "正在获取文件列表..."
+    ]
+  },
+  {
+    "context": "ShareForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "大小"
+    ]
+  },
+  {
+    "context": "SharedFilesRescannedDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "共享文件重新扫描"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "Files scanned:",
+    "comment": "",
+    "translations": [
+      "已扫描文件数："
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "Folder Scanning in Progress",
+    "comment": "",
+    "translations": [
+      "文件夹正在扫描中"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "Last folder scanned:",
+    "comment": "",
+    "translations": [
+      "最近扫描的文件夹："
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "file count",
+    "comment": "",
+    "translations": [
+      "文件数"
+    ]
+  },
+  {
+    "context": "SharedFolderScanningInProgressDialog",
+    "sourceText": "last folder",
+    "comment": "",
+    "translations": [
+      "最近文件夹"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Collapse All",
+    "comment": "",
+    "translations": [
+      "全部折叠"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Expand All",
+    "comment": "",
+    "translations": [
+      "全部展开"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Expand Level",
+    "comment": "",
+    "translations": [
+      "展开层级"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "用户共享"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Re-Browse User",
+    "comment": "",
+    "translations": [
+      "重新浏览用户"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Save To File",
+    "comment": "",
+    "translations": [
+      "保存到文件"
+    ]
+  },
+  {
+    "context": "SharesForm",
+    "sourceText": "Upload to",
+    "comment": "",
+    "translations": [
+      "上传至"
+    ]
+  },
+  {
+    "context": "SupportSoulseekDialog",
+    "sourceText": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.Lucida Grande UI'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Dear Soulseek user,</p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Soulseek is free, and does not show any advertising or include any bundled software. We rely entirely on your support to keep the system alive! As a thank you for supporting us, we offer a number of permanent and temporary perks listed on our donation page.</p></body></html>",
+    "comment": "",
+    "translations": [
+      "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\n</style></head><body style=\" font-family:'.Lucida Grande UI'; font-size:13pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">亲爱的 Soulseek 用户：</p>\n<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><br /></p>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">Soulseek 完全免费，不显示任何商业广告，也不捆绑任何多余软件。我们完全依靠广大用户的赞助支持来维持服务器网络持续运转！为感谢支持，我们在捐助页面上提供多项专属特权（如优先排队等）。</p></body></html>"
+    ]
+  },
+  {
+    "context": "SupportSoulseekDialog",
+    "sourceText": "Keep Soulseek Alive!",
+    "comment": "",
+    "translations": [
+      "支持 Soulseek 持续运营！"
+    ]
+  },
+  {
+    "context": "SupportSoulseekDialog",
+    "sourceText": "Take me there!",
+    "comment": "",
+    "translations": [
+      "前往赞助！"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Aborted",
+    "comment": "",
+    "translations": [
+      "已中止"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Banned",
+    "comment": "",
+    "translations": [
+      "已被封禁"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Cancelled",
+    "comment": "",
+    "translations": [
+      "已取消"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete",
+    "comment": "",
+    "translations": [
+      "清除已完成"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete Downloads",
+    "comment": "",
+    "translations": [
+      "清除已完成的下载"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete and Aborted",
+    "comment": "",
+    "translations": [
+      "清除已完成与已中止"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Clear Complete/Aborted Uploads",
+    "comment": "",
+    "translations": [
+      "清除已完成/已中止的上传"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Complete",
+    "comment": "",
+    "translations": [
+      "已完成"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Connecting",
+    "comment": "",
+    "translations": [
+      "正在连接"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Denied",
+    "comment": "",
+    "translations": [
+      "被拒绝"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Disallowed extension",
+    "comment": "",
+    "translations": [
+      "不允许的文件扩展名"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Downloading",
+    "comment": "",
+    "translations": [
+      "正在下载"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Downloads",
+    "comment": "",
+    "translations": [
+      "下载"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "ETA",
+    "comment": "",
+    "translations": [
+      "预计剩余时间"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Folders",
+    "comment": "",
+    "translations": [
+      "展开文件夹"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Folders [off]",
+    "comment": "",
+    "translations": [
+      "展开文件夹 [关]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Folders [on]",
+    "comment": "",
+    "translations": [
+      "展开文件夹 [开]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Users",
+    "comment": "",
+    "translations": [
+      "展开用户"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Users [off]",
+    "comment": "",
+    "translations": [
+      "展开用户 [关]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Expand Users [on]",
+    "comment": "",
+    "translations": [
+      "展开用户 [开]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "文件"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "File not shared",
+    "comment": "",
+    "translations": [
+      "文件未共享"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "File read error",
+    "comment": "",
+    "translations": [
+      "文件读取错误"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Finish Uploads and Quit [off]",
+    "comment": "",
+    "translations": [
+      "完成上传后退出 [关]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Finish Uploads and Quit [on]",
+    "comment": "",
+    "translations": [
+      "完成上传后退出 [开]"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "文件夹"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "传输"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Kbs",
+    "comment": "",
+    "translations": [
+      "KB/s"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Kilobytes Per Second",
+    "comment": "",
+    "translations": [
+      "KB/秒"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Limit Download Speed to",
+    "comment": "",
+    "translations": [
+      "限制下载速度至"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Limit Upload Speed to",
+    "comment": "",
+    "translations": [
+      "限制上传速度至"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Local Error",
+    "comment": "",
+    "translations": [
+      "本地错误"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Open Download Folder",
+    "comment": "",
+    "translations": [
+      "打开下载文件夹"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Paused",
+    "comment": "",
+    "translations": [
+      "已暂停"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Pending shutdown",
+    "comment": "",
+    "translations": [
+      "等待关机/退出"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Place",
+    "comment": "",
+    "translations": [
+      "排队位次"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Progress",
+    "comment": "",
+    "translations": [
+      "进度"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Queued",
+    "comment": "",
+    "translations": [
+      "排队中"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Requesting",
+    "comment": "",
+    "translations": [
+      "正在请求"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "大小"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Status",
+    "comment": "",
+    "translations": [
+      "状态"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Too many files",
+    "comment": "",
+    "translations": [
+      "文件数量过多"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Too many megabytes",
+    "comment": "",
+    "translations": [
+      "传输容量超限"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Transfers",
+    "comment": "",
+    "translations": [
+      "传输"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Upload Slots",
+    "comment": "",
+    "translations": [
+      "上传通道数"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Uploading",
+    "comment": "",
+    "translations": [
+      "正在上传"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Uploads",
+    "comment": "",
+    "translations": [
+      "上传"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "用户名"
+    ]
+  },
+  {
+    "context": "TransfersForm",
+    "sourceText": "Waiting for Offset",
+    "comment": "",
+    "translations": [
+      "等待断点续传位置"
+    ]
+  },
+  {
+    "context": "TypeNavigatorDialog",
+    "sourceText": "Type Navigator",
+    "comment": "",
+    "translations": [
+      "类型导航器"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Attributes",
+    "comment": "",
+    "translations": [
+      "属性"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Expand Level",
+    "comment": "",
+    "translations": [
+      "展开层级"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Expand Level [%1]",
+    "comment": "",
+    "translations": [
+      "展开层级 [%1]"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "File",
+    "comment": "",
+    "translations": [
+      "文件"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Filter Help",
+    "comment": "",
+    "translations": [
+      "过滤器帮助"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Folder",
+    "comment": "",
+    "translations": [
+      "文件夹"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "上传"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Size",
+    "comment": "",
+    "translations": [
+      "大小"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Upload File(s)",
+    "comment": "",
+    "translations": [
+      "上传文件"
+    ]
+  },
+  {
+    "context": "UploadForm",
+    "sourceText": "Upload Folder",
+    "comment": "",
+    "translations": [
+      "上传文件夹"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Open File",
+    "comment": "",
+    "translations": [
+      "打开文件"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Open Folder",
+    "comment": "",
+    "translations": [
+      "打开所在文件夹"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Remove upload",
+    "comment": "",
+    "translations": [
+      "移除上传"
+    ]
+  },
+  {
+    "context": "UploadMenuOptions",
+    "sourceText": "Remove uploads",
+    "comment": "",
+    "translations": [
+      "移除选中的上传"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Accept uploads from users in this group",
+    "comment": "",
+    "translations": [
+      "接受此分组中用户的上传请求"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Are you sure you want to delete this user group?",
+    "comment": "",
+    "translations": [
+      "确定要删除此用户分组吗？"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Configure User Groups",
+    "comment": "",
+    "translations": [
+      "配置用户分组"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Defines the download priority of users belonging to this group. Users who belong to more than one group will be prioritized by their highest-ranked group.\n\nA priority of 0 will not affect the order of downloads by users of this group relative to other downloads. A priority of 1 or more will order downloads by users of this group ahead of all other downloads, except for ones with a higher priority.",
+    "comment": "",
+    "translations": [
+      "定义属于该分组用户的下载优先级。属于多个分组的用户将按最高优先级分组计算。\n\n优先级为 0 时不影响该组用户相对于其他下载的顺序。优先级为 1 或更高将使该组用户的下载排在其他下载之前（更高优先级的除外）。"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Delete Group",
+    "comment": "",
+    "translations": [
+      "删除分组"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Delete group?",
+    "comment": "",
+    "translations": [
+      "删除分组？"
+    ]
+  },
+  {
+    "context": "UserGroupConfigDialog",
+    "sourceText": "Download Priority",
+    "comment": "",
+    "translations": [
+      "下载优先级"
+    ]
+  },
+  {
+    "context": "UserGroupsDialog",
+    "sourceText": "Create New Group",
+    "comment": "",
+    "translations": [
+      "创建新分组"
+    ]
+  },
+  {
+    "context": "UserGroupsDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "用户分组"
+    ]
+  },
+  {
+    "context": "UserGroupsDialog",
+    "sourceText": "User Groups for",
+    "comment": "",
+    "translations": [
+      "所属分组："
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "A connection could not be successfully formed to the user.",
+    "comment": "",
+    "translations": [
+      "无法成功连接到该用户。"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "用户信息"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Free to upload?",
+    "comment": "",
+    "translations": [
+      "允许自由上传？"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "No",
+    "comment": "",
+    "translations": [
+      "否"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "No user info.",
+    "comment": "",
+    "translations": [
+      "暂无用户信息。"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Queued uploads",
+    "comment": "",
+    "translations": [
+      "排队中的上传"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Requesting...",
+    "comment": "",
+    "translations": [
+      "正在获取..."
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Upload slots",
+    "comment": "",
+    "translations": [
+      "上传通道"
+    ]
+  },
+  {
+    "context": "UserInfoForm",
+    "sourceText": "Yes",
+    "comment": "",
+    "translations": [
+      "是"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Add User",
+    "comment": "",
+    "translations": [
+      "添加用户"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Configure User Groups",
+    "comment": "",
+    "translations": [
+      "配置用户分组"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Files",
+    "comment": "",
+    "translations": [
+      "文件数"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Form",
+    "comment": "",
+    "translations": [
+      "好友列表"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Groups",
+    "comment": "",
+    "translations": [
+      "分组"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Ignored",
+    "comment": "",
+    "translations": [
+      "已拉黑/忽略"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "K/s",
+    "comment": "",
+    "translations": [
+      "速度 (KB/s)"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Message Users",
+    "comment": "",
+    "translations": [
+      "群发消息"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Note",
+    "comment": "",
+    "translations": [
+      "备注"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Online Alerts",
+    "comment": "",
+    "translations": [
+      "上线提醒"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "Unshared",
+    "comment": "",
+    "translations": [
+      "屏蔽共享"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "User",
+    "comment": "",
+    "translations": [
+      "用户名"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "User Info",
+    "comment": "",
+    "translations": [
+      "用户信息"
+    ]
+  },
+  {
+    "context": "UserListForm",
+    "sourceText": "User List",
+    "comment": "",
+    "translations": [
+      "好友列表"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Add user note",
+    "comment": "",
+    "translations": [
+      "添加用户备注"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Add user to list",
+    "comment": "",
+    "translations": [
+      "添加到好友列表"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Alert when user goes online",
+    "comment": "",
+    "translations": [
+      "当该用户上线时提醒"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Browse user's files",
+    "comment": "",
+    "translations": [
+      "浏览用户共享文件"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Edit user note",
+    "comment": "",
+    "translations": [
+      "编辑用户备注"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Get User Info",
+    "comment": "",
+    "translations": [
+      "获取用户信息"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Gift Privileges",
+    "comment": "",
+    "translations": [
+      "赠送特权"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Give User Membership",
+    "comment": "",
+    "translations": [
+      "邀请加入房间"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Ignore user",
+    "comment": "",
+    "translations": [
+      "忽略/拉黑用户"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Make User Operator",
+    "comment": "",
+    "translations": [
+      "设为房间管理员"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Message user",
+    "comment": "",
+    "translations": [
+      "向用户发送私聊"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Private Rooms",
+    "comment": "",
+    "translations": [
+      "私密房间"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Re-share files with user",
+    "comment": "",
+    "translations": [
+      "重新与该用户共享文件"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove User's Membership",
+    "comment": "",
+    "translations": [
+      "移出房间"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove User's Operator Status",
+    "comment": "",
+    "translations": [
+      "取消管理员权限"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove online status alert",
+    "comment": "",
+    "translations": [
+      "移除上线提醒"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Remove user from list",
+    "comment": "",
+    "translations": [
+      "从好友列表中移除"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "See User Log",
+    "comment": "",
+    "translations": [
+      "查看用户日志"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Set user's groups",
+    "comment": "",
+    "translations": [
+      "设置用户分组"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Unignore user",
+    "comment": "",
+    "translations": [
+      "取消忽略"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Unshare files from user",
+    "comment": "",
+    "translations": [
+      "对该用户取消共享"
+    ]
+  },
+  {
+    "context": "UserMenuOptions",
+    "sourceText": "Upload to user",
+    "comment": "",
+    "translations": [
+      "主动上传文件给用户"
+    ]
+  },
+  {
+    "context": "UserNoteDialog",
+    "sourceText": "Clear",
+    "comment": "",
+    "translations": [
+      "清空"
+    ]
+  },
+  {
+    "context": "UserNoteDialog",
+    "sourceText": "Dialog",
+    "comment": "",
+    "translations": [
+      "用户备注"
+    ]
+  },
+  {
+    "context": "UserNoteDialog",
+    "sourceText": "Save",
+    "comment": "",
+    "translations": [
+      "保存"
+    ]
+  }
+]
